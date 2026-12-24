@@ -1,12 +1,14 @@
 # Forgemaster Documentation
 
-This directory contains detailed documentation for the Forgemaster constraint-aware
-agentic compiler and the SuperInstance ecosystem.
+Start with the [Python Core Visual Guide](PYTHON-CORE-VISUAL-GUIDE.md) and its [runnable tour](../examples/visual_tour.py) for the current installable Python package. The diagrams show dependency execution, retries, failure propagation, parallel recipes, unique tickets, and monitoring.
+
+The remaining documents cover broader SuperInstance research, historical designs, and hardware experiments. They are not all descriptions of the current Python API.
 
 ## Index
 
 | Document | Description |
 |----------|-------------|
+| [PYTHON-CORE-VISUAL-GUIDE.md](PYTHON-CORE-VISUAL-GUIDE.md) | Current Python core behavior in three runnable visual examples |
 | [ARCHITECTURE.md](ARCHITECTURE.md) | System architecture — layers, data flow, how assembly works as a constraint |
 | [ARCHITECTURE-BLUEPRINT.md](ARCHITECTURE-BLUEPRINT.md) | Detailed blueprint for the architecture |
 | [ARCHITECTURE-IRREDUCIBLE.md](ARCHITECTURE-IRREDUCIBLE.md) | Irreducible components of the architecture |

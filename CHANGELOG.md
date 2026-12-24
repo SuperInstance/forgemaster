@@ -2,12 +2,20 @@
 
 All notable changes to Forgemaster are documented in this file. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the Python package uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Documentation
+
+- Added three self-contained SVG examples for dependency order and retries, failure propagation, and parallel recipe execution.
+- Added a Python Core Visual Guide and a runnable `examples/visual_tour.py` that asserts the behavior shown in the diagrams.
+- Linked the visual guide from the README and documentation index and included its assets in the source distribution.
+
 ## [0.2.0] - 2026-12-24
 
 ### Added
 
 - Opt-in parallel recipe execution through `BuildQueue.drain(parallel=True)` and `Forge.build_all(parallel=True)`, with configurable worker limits and results in priority claim order.
-- Queue-wide default retries. `Step(retries=None)` inherits the default, while `retries=0` explicitly disables retries.
+- Queue-wide default retries. `Step(retries=None)` inherits the queue default, while `retries=0` explicitly disables retries.
 - Readable unique tickets for duplicate recipe names, exact-ticket cancellation, `cancel_recipe(name)`, and `Forge.reset_ticket(ticket)`.
 - Build-result fields for tickets, failed steps, skipped steps, per-step attempts, and elapsed time.
 - Validation for recipe/step fields, worker counts, retry policy, event capacity, and artifact TTL.

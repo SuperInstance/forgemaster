@@ -18,6 +18,8 @@ The installable `forgemaster` package is a small, standard-library-only Python 3
 - **Artifact metadata:** full SHA-256 content digests, state tracking, defensive serialization, and explicit TTL expiration.
 - **Structural fingerprints:** canonical, full SHA-256 recipe and step fingerprints.
 
+**Prefer a visual tour?** See the [Python Core Visual Guide](https://github.com/SuperInstance/forgemaster/blob/main/docs/PYTHON-CORE-VISUAL-GUIDE.md), with three diagrams backed by a runnable example.
+
 ## Installation
 
 From a checkout:
@@ -79,6 +81,12 @@ Run the complete example after installing the package:
 python examples/quick_start.py
 ```
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SuperInstance/forgemaster/main/docs/assets/forgemaster-recipe-workflow.svg" width="900" alt="A dependency graph showing fetch before compile, test, and package, an independent lint branch, and a ticketed build result">
+</p>
+
+The visual guide's `release` example adds an independent `lint` branch and shows how retries, attempts, and monitoring appear in a real result.
+
 ## Scheduling and tickets
 
 Higher-priority work is claimed first. Submissions with equal priority retain FIFO order, even when their wall-clock timestamps tie.
@@ -125,6 +133,10 @@ Parallelism is **between recipes**, not between steps in one recipe. Results rem
 
 Threads do not remove the Python GIL, so this is not a promise of faster CPU-bound Python code. Use actions that manage external processes when process isolation or CPU parallelism is required.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SuperInstance/forgemaster/main/docs/assets/forgemaster-parallel-sequence.svg" width="900" alt="A sequence showing LOW submitted first, HIGH claimed first, concurrent workers, ticket-specific events, and results returned in claim order">
+</p>
+
 ## Failure and retry semantics
 
 - `retries=None` (the default) inherits `BuildQueue.default_retries` or `ForgeConfig.retry_default`.
@@ -135,6 +147,12 @@ Threads do not remove the Python GIL, so this is not a promise of faster CPU-bou
 - Retry success clears the error left by earlier attempts.
 
 Reset an exact submission with `forge.reset_ticket(ticket)`. The legacy `forge.reset_steps(name)` resets the most recently submitted recipe with that name. Resetting changes step status, attempts, and errors; it does not requeue the recipe automatically.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SuperInstance/forgemaster/main/docs/assets/forgemaster-failure-workflow.svg" width="900" alt="Prepare and audit succeed, migrate fails after three attempts, schema check and serve are skipped without running, and the result reports every outcome">
+</p>
+
+Run all three visual scenarios with `python examples/visual_tour.py` after installing the package.
 
 ## Artifact metadata and expiration
 
@@ -183,9 +201,10 @@ make core-check   # lint, tests + coverage, example, wheel/sdist build
 Or run the commands individually:
 
 ```bash
-python -m ruff check forgemaster examples/quick_start.py tests/test_v02.py
+python -m ruff check forgemaster examples/quick_start.py examples/visual_tour.py tests/test_v02.py
 python -m pytest tests/test_*.py --cov=forgemaster --cov-report=term-missing
 python examples/quick_start.py
+python examples/visual_tour.py
 python -m build
 ```
 
