@@ -1,0 +1,191 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 988 534" role="img" lang="en" aria-labelledby="archify-diagram-title archify-diagram-description" width="988" height="534">
+  <style>.fm-0{fill:rgb(248, 250, 252);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-1{fill:rgb(0, 0, 0);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-2{fill:rgb(148, 163, 184);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-3{fill:rgb(5, 150, 105);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-4{fill:rgb(225, 29, 72);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-5{fill:rgb(124, 58, 237);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-6{fill:none;fill-opacity:1;stroke:rgb(226, 232, 240);stroke-opacity:1;stroke-width:0.5px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-7{fill:url("#grid");fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-8{fill:rgba(248, 250, 252, 0.65);fill-opacity:1;stroke:rgb(203, 213, 225);stroke-opacity:1;stroke-width:1px;stroke-dasharray:6px, 6px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-9{fill:rgb(148, 163, 184);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:10px;font-weight:600;text-anchor:start;dominant-baseline:auto;display:block}
+.fm-10{fill:none;fill-opacity:1;stroke:rgb(148, 163, 184);stroke-opacity:1;stroke-width:1.1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-11{fill:rgb(255, 255, 255);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-12{fill:rgb(100, 116, 139);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:8px;font-weight:600;text-anchor:middle;dominant-baseline:auto;display:block}
+.fm-13{fill:none;fill-opacity:1;stroke:rgb(5, 150, 105);stroke-opacity:1;stroke-width:1.1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-14{fill:rgb(5, 150, 105);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:8px;font-weight:600;text-anchor:middle;dominant-baseline:auto;display:block}
+.fm-15{fill:none;fill-opacity:1;stroke:rgb(124, 58, 237);stroke-opacity:1;stroke-width:1.1px;stroke-dasharray:4px, 4px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-16{fill:rgb(234, 88, 12);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:8px;font-weight:600;text-anchor:middle;dominant-baseline:auto;display:block}
+.fm-17{fill:none;fill-opacity:1;stroke:rgb(148, 163, 184);stroke-opacity:1;stroke-width:1.4px;stroke-linecap:butt;stroke-linejoin:miter;marker-end:url("#arrowhead");font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-18{fill:none;fill-opacity:1;stroke:rgb(5, 150, 105);stroke-opacity:1;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;marker-end:url("#arrowhead-emphasis");font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-19{fill:none;fill-opacity:1;stroke:rgb(124, 58, 237);stroke-opacity:1;stroke-width:1.4px;stroke-dasharray:4px, 4px;stroke-linecap:butt;stroke-linejoin:miter;marker-end:url("#arrowhead-dashed");font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-20{fill:rgba(148, 163, 184, 0.18);fill-opacity:1;stroke:rgb(100, 116, 139);stroke-opacity:1;stroke-width:1.5px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-21{fill:none;fill-opacity:1;stroke:rgb(100, 116, 139);stroke-opacity:1;stroke-width:1.35px;stroke-linecap:round;stroke-linejoin:round;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto;opacity:0.76}
+.fm-22{fill:none;fill-opacity:1;stroke:rgb(100, 116, 139);stroke-opacity:1;stroke-width:1.35px;stroke-linecap:round;stroke-linejoin:round;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-23{fill:rgb(15, 23, 42);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:11px;font-weight:600;text-anchor:middle;dominant-baseline:auto;display:block}
+.fm-24{fill:rgb(100, 116, 139);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:8px;font-weight:400;text-anchor:middle;dominant-baseline:auto;display:block}
+.fm-25{fill:rgb(100, 116, 139);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:7px;font-weight:400;text-anchor:middle;dominant-baseline:auto;display:block}
+.fm-26{fill:rgba(52, 211, 153, 0.18);fill-opacity:1;stroke:rgb(5, 150, 105);stroke-opacity:1;stroke-width:1.5px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-27{fill:none;fill-opacity:1;stroke:rgb(5, 150, 105);stroke-opacity:1;stroke-width:1.35px;stroke-linecap:round;stroke-linejoin:round;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto;opacity:0.76}
+.fm-28{fill:none;fill-opacity:1;stroke:rgb(5, 150, 105);stroke-opacity:1;stroke-width:1.35px;stroke-linecap:round;stroke-linejoin:round;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-29{fill:rgba(251, 113, 133, 0.15);fill-opacity:1;stroke:rgb(225, 29, 72);stroke-opacity:1;stroke-width:1.5px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-30{fill:none;fill-opacity:1;stroke:rgb(225, 29, 72);stroke-opacity:1;stroke-width:1.35px;stroke-linecap:round;stroke-linejoin:round;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto;opacity:0.76}
+.fm-31{fill:none;fill-opacity:1;stroke:rgb(225, 29, 72);stroke-opacity:1;stroke-width:1.35px;stroke-linecap:round;stroke-linejoin:round;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-32{fill:rgb(5, 150, 105);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:7px;font-weight:400;text-anchor:middle;dominant-baseline:auto;display:block}
+.fm-33{fill:rgba(167, 139, 250, 0.2);fill-opacity:1;stroke:rgb(124, 58, 237);stroke-opacity:1;stroke-width:1.5px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-34{fill:none;fill-opacity:1;stroke:rgb(124, 58, 237);stroke-opacity:1;stroke-width:1.35px;stroke-linecap:round;stroke-linejoin:round;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto;opacity:0.76}
+.fm-35{fill:none;fill-opacity:1;stroke:rgb(124, 58, 237);stroke-opacity:1;stroke-width:1.35px;stroke-linecap:round;stroke-linejoin:round;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-36{fill:rgb(124, 58, 237);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:7px;font-weight:400;text-anchor:middle;dominant-baseline:auto;display:block}
+.fm-37{fill:rgb(5, 150, 105);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:8px;font-weight:400;text-anchor:middle;dominant-baseline:auto;display:block}
+.fm-38{fill:rgb(124, 58, 237);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:8px;font-weight:400;text-anchor:middle;dominant-baseline:auto;display:block}
+.fm-39{fill:rgb(15, 23, 42);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:12px;font-weight:650;text-anchor:start;dominant-baseline:auto;display:block}
+.fm-40{fill:rgba(52, 211, 153, 0.18);fill-opacity:1;stroke:rgb(5, 150, 105);stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-41{fill:rgb(100, 116, 139);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:7.5px;font-weight:500;text-anchor:start;dominant-baseline:auto;display:block}
+.fm-42{fill:rgba(251, 113, 133, 0.15);fill-opacity:1;stroke:rgb(225, 29, 72);stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-43{fill:rgba(167, 139, 250, 0.2);fill-opacity:1;stroke:rgb(124, 58, 237);stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-44{fill:rgba(148, 163, 184, 0.18);fill-opacity:1;stroke:rgb(100, 116, 139);stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}</style>
+  <rect width="100%" height="100%" class="fm-0" />
+  <title id="archify-diagram-title" class="fm-1">A Recipe Runs in Dependency Order</title>
+  <desc id="archify-diagram-description" class="fm-1">A workflow diagram generated by Archify.</desc>
+  <defs class="fm-1">
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto" class="fm-1">
+      <polygon points="0 0, 10 3.5, 0 7" class="fm-2" />
+    </marker>
+    <marker id="arrowhead-emphasis" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto" class="fm-1">
+      <polygon points="0 0, 10 3.5, 0 7" class="fm-3" />
+    </marker>
+    <marker id="arrowhead-security" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto" class="fm-1">
+      <polygon points="0 0, 10 3.5, 0 7" class="fm-4" />
+    </marker>
+    <marker id="arrowhead-dashed" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto" class="fm-1">
+      <polygon points="0 0, 10 3.5, 0 7" class="fm-5" />
+    </marker>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse" class="fm-1">
+      <path d="M 40 0 L 0 0 0 40" stroke-width="0.5" class="fm-6" />
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#grid)" class="fm-7" />
+  <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-0" x="40" y="52" width="932" height="106" rx="10" stroke-width="1" class="fm-8" />
+  <text x="54" y="74" font-size="10" font-weight="600" class="fm-9">01 / Release path</text>
+  <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-1" x="40" y="178" width="932" height="106" rx="10" stroke-width="1" class="fm-8" />
+  <text x="54" y="200" font-size="10" font-weight="600" class="fm-9">02 / Independent branch</text>
+  <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-2" x="40" y="304" width="932" height="106" rx="10" stroke-width="1" class="fm-8" />
+  <text x="54" y="326" font-size="10" font-weight="600" class="fm-9">03 / Build result</text>
+  <line x1="76" y1="35" x2="168" y2="35" stroke-width="1.1" class="fm-10" />
+  <rect x="76" y="27" width="92" height="16" rx="4" class="fm-11" />
+  <text x="122" y="39" font-size="8" font-weight="600" text-anchor="middle" class="fm-12">Source</text>
+  <line x1="275.6" y1="35" x2="543.6" y2="35" stroke-width="1.1" class="fm-13" />
+  <rect x="275.6" y="27" width="268" height="16" rx="4" class="fm-11" />
+  <text x="409.6" y="39" font-size="8" font-weight="600" text-anchor="middle" class="fm-14">Build and verify</text>
+  <line x1="627.6" y1="35" x2="839.6" y2="35" stroke-width="1.1" class="fm-15" />
+  <rect x="627.6" y="27" width="212" height="16" rx="4" class="fm-11" />
+  <text x="733.6" y="39" font-size="8" font-weight="600" text-anchor="middle" class="fm-16">Package and report</text>
+  <path data-edge-from="compile" data-edge-to="test" data-edge-key="0" data-edge-id="compile-test" data-composition-points="395.6,120;423.6,120" d="M 395.6 120 L 423.6 120" stroke-width="1.4" marker-end="url(#arrowhead)" class="fm-17" />
+  <path data-edge-from="fetch" data-edge-to="compile" data-edge-label="success" data-edge-key="1" data-edge-id="fetch-compile" data-composition-points="196,120;247.60000000000002,120" d="M 196 120 L 247.60000000000002 120" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)" class="fm-18" />
+  <path data-edge-from="fetch" data-edge-to="lint" data-edge-label="independent work" data-edge-key="2" data-edge-id="fetch-lint" data-composition-points="196,120;212,120;212,168;321.6,168;321.6,212" d="M 196 120 L 212 120 L 212 168 L 321.6 168 L 321.6 212" stroke-width="1.4" marker-end="url(#arrowhead-dashed)" class="fm-19" />
+  <path data-edge-from="lint" data-edge-to="result" data-edge-label="also recorded" data-edge-key="3" data-edge-id="lint-result" data-composition-points="321.6,280;321.6,379;709.6,379" d="M 321.6 280 L 321.6 379 L 709.6 379" stroke-width="1.4" marker-end="url(#arrowhead-dashed)" class="fm-19" />
+  <path data-edge-from="package" data-edge-to="result" data-edge-label="completed" data-edge-key="4" data-edge-id="package-result" data-composition-points="673.6,146;673.6,231;793.6,231;793.6,338" d="M 673.6 146 L 673.6 231 L 793.6 231 L 793.6 338" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)" class="fm-18" />
+  <path data-edge-from="test" data-edge-to="package" data-edge-key="5" data-edge-id="test-package" data-composition-points="571.6,120;599.6,120" d="M 571.6 120 L 599.6 120" stroke-width="1.4" marker-end="url(#arrowhead)" class="fm-17" />
+  <g id="node-fetch" data-node-id="fetch" data-node-label="fetch" tabindex="0" role="button" aria-label="Focus fetch, retry succeeds, Release path › Source" aria-pressed="false" data-node-kind="external" data-node-sublabel="retry succeeds" data-node-tag="2 attempts" data-node-context="Release path › Source" class="fm-1">
+    <title class="fm-1">fetch · retry succeeds · Release path › Source · 2 attempts</title>
+    <rect x="48" y="86" width="148" height="68" rx="6" class="fm-11" />
+    <rect x="48" y="86" width="148" height="68" rx="6" stroke-width="1.5" class="fm-20" />
+    <g aria-hidden="true" data-semantic-sigil="external" transform="translate(54 92) scale(0.6875)" class="fm-21">
+      <rect x="2.5" y="5" width="8.5" height="8" rx="1.5" class="fm-22" />
+      <path d="M8 2.5h5.5V8M13.5 2.5 7.5 8.5" class="fm-22" />
+    </g>
+    <text data-node-label="" x="122" y="107" font-size="11" font-weight="600" text-anchor="middle" class="fm-23">fetch</text>
+    <text x="122" y="124" font-size="8" text-anchor="middle" class="fm-24">retry succeeds</text>
+    <text x="122" y="142" font-size="7" text-anchor="middle" class="fm-25">2 attempts</text>
+  </g>
+  <g id="node-compile" data-node-id="compile" data-node-label="compile" tabindex="0" role="button" aria-label="Focus compile, depends on fetch, Release path › Build and verify" aria-pressed="false" data-node-kind="backend" data-node-sublabel="depends on fetch" data-node-context="Release path › Build and verify" class="fm-1">
+    <title class="fm-1">compile · depends on fetch · Release path › Build and verify</title>
+    <rect x="247.60000000000002" y="94" width="148" height="52" rx="6" class="fm-11" />
+    <rect x="247.60000000000002" y="94" width="148" height="52" rx="6" stroke-width="1.5" class="fm-26" />
+    <g aria-hidden="true" data-semantic-sigil="backend" transform="translate(253.60000000000002 100) scale(0.6875)" class="fm-27">
+      <path d="M6 3 3 8l3 5M10 3l3 5-3 5" class="fm-28" />
+    </g>
+    <text data-node-label="" x="321.6" y="115" font-size="11" font-weight="600" text-anchor="middle" class="fm-23">compile</text>
+    <text x="321.6" y="132" font-size="8" text-anchor="middle" class="fm-24">depends on fetch</text>
+  </g>
+  <g id="node-test" data-node-id="test" data-node-label="test" tabindex="0" role="button" aria-label="Focus test, depends on compile, Release path › Build and verify" aria-pressed="false" data-node-kind="security" data-node-sublabel="depends on compile" data-node-context="Release path › Build and verify" class="fm-1">
+    <title class="fm-1">test · depends on compile · Release path › Build and verify</title>
+    <rect x="423.6" y="94" width="148" height="52" rx="6" class="fm-11" />
+    <rect x="423.6" y="94" width="148" height="52" rx="6" stroke-width="1.5" class="fm-29" />
+    <g aria-hidden="true" data-semantic-sigil="security" transform="translate(429.6 100) scale(0.6875)" class="fm-30">
+      <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z" class="fm-31" />
+      <path d="m5.8 8 1.5 1.5 3-3" class="fm-31" />
+    </g>
+    <text data-node-label="" x="497.6" y="115" font-size="11" font-weight="600" text-anchor="middle" class="fm-23">test</text>
+    <text x="497.6" y="132" font-size="8" text-anchor="middle" class="fm-24">depends on compile</text>
+  </g>
+  <g id="node-package" data-node-id="package" data-node-label="package" tabindex="0" role="button" aria-label="Focus package, depends on test, Release path › Package and report" aria-pressed="false" data-node-kind="backend" data-node-sublabel="depends on test" data-node-context="Release path › Package and report" class="fm-1">
+    <title class="fm-1">package · depends on test · Release path › Package and report</title>
+    <rect x="599.6" y="94" width="148" height="52" rx="6" class="fm-11" />
+    <rect x="599.6" y="94" width="148" height="52" rx="6" stroke-width="1.5" class="fm-26" />
+    <g aria-hidden="true" data-semantic-sigil="backend" transform="translate(605.6 100) scale(0.6875)" class="fm-27">
+      <path d="M6 3 3 8l3 5M10 3l3 5-3 5" class="fm-28" />
+    </g>
+    <text data-node-label="" x="673.6" y="115" font-size="11" font-weight="600" text-anchor="middle" class="fm-23">package</text>
+    <text x="673.6" y="132" font-size="8" text-anchor="middle" class="fm-24">depends on test</text>
+  </g>
+  <g id="node-lint" data-node-id="lint" data-node-label="lint" tabindex="0" role="button" aria-label="Focus lint, also depends on fetch, Independent branch › Build and verify" aria-pressed="false" data-node-kind="backend" data-node-sublabel="also depends on fetch" data-node-tag="independent" data-node-context="Independent branch › Build and verify" class="fm-1">
+    <title class="fm-1">lint · also depends on fetch · Independent branch › Build and verify · independent</title>
+    <rect x="247.60000000000002" y="212" width="148" height="68" rx="6" class="fm-11" />
+    <rect x="247.60000000000002" y="212" width="148" height="68" rx="6" stroke-width="1.5" class="fm-26" />
+    <g aria-hidden="true" data-semantic-sigil="backend" transform="translate(253.60000000000002 218) scale(0.6875)" class="fm-27">
+      <path d="M6 3 3 8l3 5M10 3l3 5-3 5" class="fm-28" />
+    </g>
+    <text data-node-label="" x="321.6" y="233" font-size="11" font-weight="600" text-anchor="middle" class="fm-23">lint</text>
+    <text x="321.6" y="250" font-size="8" text-anchor="middle" class="fm-24">also depends on fetch</text>
+    <text x="321.6" y="268" font-size="7" text-anchor="middle" class="fm-32">independent</text>
+  </g>
+  <g id="node-result" data-node-id="result" data-node-label="Build result" tabindex="0" role="button" aria-label="Focus Build result, steps, attempts, errors, timing, Build result › Package and report" aria-pressed="false" data-node-kind="database" data-node-sublabel="steps, attempts, errors, timing" data-node-tag="ticket: release" data-node-context="Build result › Package and report" class="fm-1">
+    <title class="fm-1">Build result · steps, attempts, errors, timing · Build result › Package and report · ticket: release</title>
+    <rect x="709.6" y="338" width="168" height="68" rx="6" class="fm-11" />
+    <rect x="709.6" y="338" width="168" height="68" rx="6" stroke-width="1.5" class="fm-33" />
+    <g aria-hidden="true" data-semantic-sigil="database" transform="translate(715.6 344) scale(0.6875)" class="fm-34">
+      <ellipse cx="8" cy="4" rx="5" ry="2" class="fm-35" />
+      <path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4M3 8c0 1.1 2.2 2 5 2s5-.9 5-2" class="fm-35" />
+    </g>
+    <text data-node-label="" x="793.6" y="359" font-size="11" font-weight="600" text-anchor="middle" class="fm-23">Build result</text>
+    <text x="793.6" y="376" font-size="8" text-anchor="middle" class="fm-24">steps, attempts, errors, timing</text>
+    <text x="793.6" y="394" font-size="7" text-anchor="middle" class="fm-36">ticket: release</text>
+  </g>
+  <g data-edge-from="fetch" data-edge-to="compile" data-edge-label="success" data-edge-key="1" data-edge-id="fetch-compile" class="fm-1">
+    <rect x="200" y="100" width="43.6" height="14" rx="3" class="fm-11" />
+    <text x="221.8" y="110" font-size="8" text-anchor="middle" class="fm-37">success</text>
+  </g>
+  <g data-edge-from="fetch" data-edge-to="lint" data-edge-label="independent work" data-edge-key="2" data-edge-id="fetch-lint" class="fm-1">
+    <rect x="223.4" y="148" width="86.8" height="14" rx="3" class="fm-11" />
+    <text x="266.8" y="158" font-size="8" text-anchor="middle" class="fm-38">independent work</text>
+  </g>
+  <g data-edge-from="lint" data-edge-to="result" data-edge-label="also recorded" data-edge-key="3" data-edge-id="lint-result" class="fm-1">
+    <rect x="479.40000000000003" y="359" width="72.4" height="14" rx="3" class="fm-11" />
+    <text x="515.6" y="369" font-size="8" text-anchor="middle" class="fm-38">also recorded</text>
+  </g>
+  <g data-edge-from="package" data-edge-to="result" data-edge-label="completed" data-edge-key="4" data-edge-id="package-result" class="fm-1">
+    <rect x="707" y="211" width="53.199999999999996" height="14" rx="3" class="fm-11" />
+    <text x="733.6" y="221" font-size="8" text-anchor="middle" class="fm-37">completed</text>
+  </g>
+  <g data-legend="" class="fm-1">
+    <text x="20" y="434" font-size="12" font-weight="650" class="fm-39">Legend</text>
+    <g data-legend-semantic-kind="backend" data-legend-x="20" data-legend-baseline="454" data-legend-width="91" class="fm-1">
+      <rect x="20" y="446" width="14" height="9" rx="2" stroke-width="1" class="fm-40" />
+      <text x="42" y="454" font-size="7.5" font-weight="500" class="fm-41">Agent logic</text>
+    </g>
+    <g data-legend-semantic-kind="security" data-legend-x="118" data-legend-baseline="454" data-legend-width="70" class="fm-1">
+      <rect x="118" y="446" width="14" height="9" rx="2" stroke-width="1" class="fm-42" />
+      <text x="140" y="454" font-size="7.5" font-weight="500" class="fm-41">Policy</text>
+    </g>
+    <g data-legend-semantic-kind="database" data-legend-x="195" data-legend-baseline="454" data-legend-width="109" class="fm-1">
+      <rect x="195" y="446" width="14" height="9" rx="2" stroke-width="1" class="fm-43" />
+      <text x="217" y="454" font-size="7.5" font-weight="500" class="fm-41">Context / trace</text>
+    </g>
+    <g data-legend-semantic-kind="external" data-legend-x="311" data-legend-baseline="454" data-legend-width="109" class="fm-1">
+      <rect x="311" y="446" width="14" height="9" rx="2" stroke-width="1" class="fm-44" />
+      <text x="333" y="454" font-size="7.5" font-weight="500" class="fm-41">External system</text>
+    </g>
+  </g>
+</svg>
