@@ -15,7 +15,7 @@ All notable changes to Forgemaster are documented in this file. The format follo
 ### Added
 
 - Opt-in parallel recipe execution through `BuildQueue.drain(parallel=True)` and `Forge.build_all(parallel=True)`, with configurable worker limits and results in priority claim order.
-- Queue-wide default retries. `Step(retries=None)` inherits the queue default, while `retries=0` explicitly disables retries.
+- Queue-wide default retries. `Step(retries=None)` inherits the default, while `retries=0` explicitly disables retries.
 - Readable unique tickets for duplicate recipe names, exact-ticket cancellation, `cancel_recipe(name)`, and `Forge.reset_ticket(ticket)`.
 - Build-result fields for tickets, failed steps, skipped steps, per-step attempts, and elapsed time.
 - Validation for recipe/step fields, worker counts, retry policy, event capacity, and artifact TTL.
