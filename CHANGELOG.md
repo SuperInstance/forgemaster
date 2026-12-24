@@ -2,6 +2,14 @@
 
 All notable changes to Forgemaster are documented in this file. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the Python package uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Documentation
+
+- Added three self-contained SVG examples for dependency order and retries, failure propagation, and parallel recipe execution.
+- Added a Python Core Visual Guide and a runnable `examples/visual_tour.py` that asserts the behavior shown in the diagrams.
+- Linked the visual guide from the README and documentation index and included its assets in the source distribution.
+
 ## [0.2.0] - 2026-12-24
 
 ### Added

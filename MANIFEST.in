@@ -2,5 +2,7 @@ include CHANGELOG.md
 include CONTRIBUTING.md
 include LICENSE
 include README.md
+include docs/PYTHON-CORE-VISUAL-GUIDE.md
+include docs/assets/forgemaster-*.svg
 recursive-include examples *.py
 recursive-include tests test_*.py

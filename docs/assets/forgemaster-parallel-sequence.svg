@@ -1,0 +1,278 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 860" role="img" lang="en" aria-labelledby="archify-diagram-title archify-diagram-description" width="1060" height="860">
+  <style>.fm-0{fill:rgb(248, 250, 252);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-1{fill:rgb(0, 0, 0);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-2{fill:rgb(148, 163, 184);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-3{fill:rgb(5, 150, 105);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-4{fill:rgb(225, 29, 72);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-5{fill:rgb(124, 58, 237);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-6{fill:none;fill-opacity:1;stroke:rgb(226, 232, 240);stroke-opacity:1;stroke-width:0.5px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-7{fill:url("#grid");fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-8{fill:rgba(248, 250, 252, 0.65);fill-opacity:1;stroke:rgb(203, 213, 225);stroke-opacity:1;stroke-width:1px;stroke-dasharray:6px, 6px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-9{fill:none;fill-opacity:1;stroke:rgb(148, 163, 184);stroke-opacity:1;stroke-width:0.8px;stroke-dasharray:3px, 7px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-10{fill:rgb(255, 255, 255);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-11{fill:rgba(52, 211, 153, 0.18);fill-opacity:1;stroke:rgb(5, 150, 105);stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-12{fill:rgba(251, 146, 60, 0.15);fill-opacity:1;stroke:rgb(234, 88, 12);stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-13{fill:rgba(167, 139, 250, 0.2);fill-opacity:1;stroke:rgb(124, 58, 237);stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-14{fill:none;fill-opacity:1;stroke:rgb(148, 163, 184);stroke-opacity:1;stroke-width:1.4px;stroke-linecap:butt;stroke-linejoin:miter;marker-end:url("#arrowhead");font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-15{fill:rgb(5, 150, 105);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:9px;font-weight:400;text-anchor:middle;dominant-baseline:auto;display:block}
+.fm-16{fill:none;fill-opacity:1;stroke:rgb(148, 163, 184);stroke-opacity:1;stroke-width:1.4px;stroke-dasharray:3px, 5px;stroke-linecap:butt;stroke-linejoin:miter;marker-end:url("#arrowhead");font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-17{fill:rgb(100, 116, 139);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:9px;font-weight:400;text-anchor:middle;dominant-baseline:auto;display:block}
+.fm-18{fill:none;fill-opacity:1;stroke:rgb(5, 150, 105);stroke-opacity:1;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;marker-end:url("#arrowhead-emphasis");font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-19{fill:none;fill-opacity:1;stroke:rgb(124, 58, 237);stroke-opacity:1;stroke-width:1.4px;stroke-dasharray:4px, 4px;stroke-linecap:butt;stroke-linejoin:miter;marker-end:url("#arrowhead-dashed");font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-20{fill:rgb(234, 88, 12);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:9px;font-weight:400;text-anchor:middle;dominant-baseline:auto;display:block}
+.fm-21{fill:rgb(148, 163, 184);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:9px;font-weight:600;text-anchor:start;dominant-baseline:auto;display:block}
+.fm-22{fill:rgba(148, 163, 184, 0.18);fill-opacity:1;stroke:rgb(100, 116, 139);stroke-opacity:1;stroke-width:1.5px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-23{fill:none;fill-opacity:1;stroke:rgb(100, 116, 139);stroke-opacity:1;stroke-width:1.35px;stroke-linecap:round;stroke-linejoin:round;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto;opacity:0.76}
+.fm-24{fill:none;fill-opacity:1;stroke:rgb(100, 116, 139);stroke-opacity:1;stroke-width:1.35px;stroke-linecap:round;stroke-linejoin:round;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-25{fill:rgb(15, 23, 42);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:11px;font-weight:600;text-anchor:middle;dominant-baseline:auto;display:block}
+.fm-26{fill:rgb(100, 116, 139);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:7px;font-weight:400;text-anchor:middle;dominant-baseline:auto;display:block}
+.fm-27{fill:rgba(52, 211, 153, 0.18);fill-opacity:1;stroke:rgb(5, 150, 105);stroke-opacity:1;stroke-width:1.5px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-28{fill:none;fill-opacity:1;stroke:rgb(5, 150, 105);stroke-opacity:1;stroke-width:1.35px;stroke-linecap:round;stroke-linejoin:round;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto;opacity:0.76}
+.fm-29{fill:none;fill-opacity:1;stroke:rgb(5, 150, 105);stroke-opacity:1;stroke-width:1.35px;stroke-linecap:round;stroke-linejoin:round;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-30{fill:rgba(251, 146, 60, 0.15);fill-opacity:1;stroke:rgb(234, 88, 12);stroke-opacity:1;stroke-width:1.5px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-31{fill:none;fill-opacity:1;stroke:rgb(234, 88, 12);stroke-opacity:1;stroke-width:1.35px;stroke-linecap:round;stroke-linejoin:round;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto;opacity:0.76}
+.fm-32{fill:none;fill-opacity:1;stroke:rgb(234, 88, 12);stroke-opacity:1;stroke-width:1.35px;stroke-linecap:round;stroke-linejoin:round;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-33{fill:rgb(234, 88, 12);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1.35px;stroke-linecap:round;stroke-linejoin:round;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-34{fill:rgba(167, 139, 250, 0.2);fill-opacity:1;stroke:rgb(124, 58, 237);stroke-opacity:1;stroke-width:1.5px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-35{fill:none;fill-opacity:1;stroke:rgb(124, 58, 237);stroke-opacity:1;stroke-width:1.35px;stroke-linecap:round;stroke-linejoin:round;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto;opacity:0.76}
+.fm-36{fill:none;fill-opacity:1;stroke:rgb(124, 58, 237);stroke-opacity:1;stroke-width:1.35px;stroke-linecap:round;stroke-linejoin:round;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-37{fill:rgb(15, 23, 42);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:12px;font-weight:650;text-anchor:start;dominant-baseline:auto;display:block}
+.fm-38{fill:rgb(100, 116, 139);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:10px;font-weight:500;text-anchor:start;dominant-baseline:auto;display:block}</style>
+  <rect width="100%" height="100%" class="fm-0" />
+  <title id="archify-diagram-title" class="fm-1">Parallel Recipes, Deterministic Result Order</title>
+  <desc id="archify-diagram-description" class="fm-1">A sequence diagram generated by Archify.</desc>
+  <defs class="fm-1">
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto" class="fm-1">
+      <polygon points="0 0, 10 3.5, 0 7" class="fm-2" />
+    </marker>
+    <marker id="arrowhead-emphasis" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto" class="fm-1">
+      <polygon points="0 0, 10 3.5, 0 7" class="fm-3" />
+    </marker>
+    <marker id="arrowhead-security" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto" class="fm-1">
+      <polygon points="0 0, 10 3.5, 0 7" class="fm-4" />
+    </marker>
+    <marker id="arrowhead-dashed" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto" class="fm-1">
+      <polygon points="0 0, 10 3.5, 0 7" class="fm-5" />
+    </marker>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse" class="fm-1">
+      <path d="M 40 0 L 0 0 0 40" stroke-width="0.5" class="fm-6" />
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#grid)" class="fm-7" />
+  <rect data-graph-role="structural-frame" data-composition-frame-kind="segment" data-composition-frame-id="0" x="48" y="160" width="964" height="146" rx="10" stroke-width="1" class="fm-8" />
+  <rect data-graph-role="structural-frame" data-composition-frame-kind="segment" data-composition-frame-id="1" x="48" y="324" width="964" height="314" rx="10" stroke-width="1" class="fm-8" />
+  <rect data-graph-role="structural-frame" data-composition-frame-kind="segment" data-composition-frame-id="2" x="48" y="656" width="964" height="90" rx="10" stroke-width="1" class="fm-8" />
+  <path d="M 128 142 L 128 795" stroke-width="0.8" stroke-dasharray="3,7" class="fm-9" />
+  <path d="M 293.2 142 L 293.2 795" stroke-width="0.8" stroke-dasharray="3,7" class="fm-9" />
+  <path d="M 458.4 142 L 458.4 795" stroke-width="0.8" stroke-dasharray="3,7" class="fm-9" />
+  <path d="M 623.5999999999999 142 L 623.5999999999999 795" stroke-width="0.8" stroke-dasharray="3,7" class="fm-9" />
+  <path d="M 788.8 142 L 788.8 795" stroke-width="0.8" stroke-dasharray="3,7" class="fm-9" />
+  <path d="M 954 142 L 954 795" stroke-width="0.8" stroke-dasharray="3,7" class="fm-9" />
+  <rect x="288.2" y="174" width="10" height="138" rx="3" class="fm-10" />
+  <rect x="288.2" y="174" width="10" height="138" rx="3" stroke-width="1" class="fm-11" />
+  <rect x="288.2" y="342" width="10" height="390" rx="3" class="fm-10" />
+  <rect x="288.2" y="342" width="10" height="390" rx="3" stroke-width="1" class="fm-11" />
+  <rect x="453.4" y="384" width="10" height="306" rx="3" class="fm-10" />
+  <rect x="453.4" y="384" width="10" height="306" rx="3" stroke-width="1" class="fm-12" />
+  <rect x="618.5999999999999" y="426" width="10" height="222" rx="3" class="fm-10" />
+  <rect x="618.5999999999999" y="426" width="10" height="222" rx="3" stroke-width="1" class="fm-11" />
+  <rect x="783.8" y="468" width="10" height="138" rx="3" class="fm-10" />
+  <rect x="783.8" y="468" width="10" height="138" rx="3" stroke-width="1" class="fm-11" />
+  <rect x="949" y="510" width="10" height="54" rx="3" class="fm-10" />
+  <rect x="949" y="510" width="10" height="54" rx="3" stroke-width="1" class="fm-13" />
+  <g data-edge-from="caller" data-edge-to="forge" data-edge-label="submit(report, LOW)" data-edge-key="0" data-edge-id="submit-low" class="fm-1">
+    <path data-composition-edge-from="caller" data-composition-edge-to="forge" data-composition-edge-id="submit-low" data-composition-points="135,180;286.2,180" d="M 135 180 L 286.2 180" stroke-width="1.4" marker-end="url(#arrowhead)" class="fm-14" />
+    <g class="fm-1">
+      <rect x="155.2" y="160" width="110.8" height="16" rx="3" class="fm-10" />
+      <text x="210.6" y="170" font-size="9" text-anchor="middle" class="fm-15">submit(report, LOW)</text>
+    </g>
+  </g>
+  <g data-edge-from="forge" data-edge-to="caller" data-edge-label="ticket: report" data-edge-key="1" data-edge-id="ticket-low" class="fm-1">
+    <path data-composition-edge-from="forge" data-composition-edge-to="caller" data-composition-edge-id="ticket-low" data-composition-points="286.2,222;135,222" d="M 286.2 222 L 135 222" stroke-width="1.4" stroke-dasharray="3,5" marker-end="url(#arrowhead)" class="fm-16" />
+    <g class="fm-1">
+      <rect x="168.2" y="202" width="84.8" height="16" rx="3" class="fm-10" />
+      <text x="210.6" y="212" font-size="9" text-anchor="middle" class="fm-17">ticket: report</text>
+    </g>
+  </g>
+  <g data-edge-from="caller" data-edge-to="forge" data-edge-label="submit(report, HIGH)" data-edge-key="2" data-edge-id="submit-high" class="fm-1">
+    <path data-composition-edge-from="caller" data-composition-edge-to="forge" data-composition-edge-id="submit-high" data-composition-points="135,264;286.2,264" d="M 135 264 L 286.2 264" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)" class="fm-18" />
+    <g class="fm-1">
+      <rect x="152.6" y="244" width="116" height="16" rx="3" class="fm-10" />
+      <text x="210.6" y="254" font-size="9" text-anchor="middle" class="fm-15">submit(report, HIGH)</text>
+    </g>
+  </g>
+  <g data-edge-from="forge" data-edge-to="caller" data-edge-label="ticket: report#2" data-edge-key="3" data-edge-id="ticket-high" class="fm-1">
+    <path data-composition-edge-from="forge" data-composition-edge-to="caller" data-composition-edge-id="ticket-high" data-composition-points="286.2,298;135,298" d="M 286.2 298 L 135 298" stroke-width="1.4" stroke-dasharray="3,5" marker-end="url(#arrowhead)" class="fm-16" />
+    <g class="fm-1">
+      <rect x="163" y="278" width="95.2" height="16" rx="3" class="fm-10" />
+      <text x="210.6" y="288" font-size="9" text-anchor="middle" class="fm-17">ticket: report#2</text>
+    </g>
+  </g>
+  <g data-edge-from="caller" data-edge-to="forge" data-edge-label="build_all(parallel=True)" data-edge-key="4" data-edge-id="build-parallel" class="fm-1">
+    <path data-composition-edge-from="caller" data-composition-edge-to="forge" data-composition-edge-id="build-parallel" data-composition-points="135,348;286.2,348" d="M 135 348 L 286.2 348" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)" class="fm-18" />
+    <g class="fm-1">
+      <rect x="142.2" y="328" width="136.8" height="16" rx="3" class="fm-10" />
+      <text x="210.6" y="338" font-size="9" text-anchor="middle" class="fm-15">build_all(parallel=True)</text>
+    </g>
+  </g>
+  <g data-edge-from="forge" data-edge-to="queue" data-edge-label="drain with two workers" data-edge-key="5" data-edge-id="claim-priority" class="fm-1">
+    <path data-composition-edge-from="forge" data-composition-edge-to="queue" data-composition-edge-id="claim-priority" data-composition-points="300.2,390;451.4,390" d="M 300.2 390 L 451.4 390" stroke-width="1.4" marker-end="url(#arrowhead)" class="fm-14" />
+    <g class="fm-1">
+      <rect x="312.59999999999997" y="370" width="126.4" height="16" rx="3" class="fm-10" />
+      <text x="375.79999999999995" y="380" font-size="9" text-anchor="middle" class="fm-15">drain with two workers</text>
+    </g>
+  </g>
+  <g data-edge-from="queue" data-edge-to="worker_a" data-edge-label="claim report#2 · HIGH first" data-edge-key="6" data-edge-id="claim-high" class="fm-1">
+    <path data-composition-edge-from="queue" data-composition-edge-to="worker_a" data-composition-edge-id="claim-high" data-composition-points="465.4,432;616.5999999999999,432" d="M 465.4 432 L 616.5999999999999 432" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)" class="fm-18" />
+    <g class="fm-1">
+      <rect x="464.8" y="412" width="152.4" height="16" rx="3" class="fm-10" />
+      <text x="541" y="422" font-size="9" text-anchor="middle" class="fm-15">claim report#2 · HIGH first</text>
+    </g>
+  </g>
+  <g data-edge-from="queue" data-edge-to="worker_b" data-edge-label="claim report · LOW second" data-edge-key="7" data-edge-id="claim-low" class="fm-1">
+    <path data-composition-edge-from="queue" data-composition-edge-to="worker_b" data-composition-edge-id="claim-low" data-composition-points="465.4,474;781.8,474" d="M 465.4 474 L 781.8 474" stroke-width="1.4" marker-end="url(#arrowhead)" class="fm-14" />
+    <g class="fm-1">
+      <rect x="552.5999999999999" y="454" width="142" height="16" rx="3" class="fm-10" />
+      <text x="623.5999999999999" y="464" font-size="9" text-anchor="middle" class="fm-15">claim report · LOW second</text>
+    </g>
+  </g>
+  <g data-edge-from="worker_a" data-edge-to="monitor" data-edge-label="events tagged report#2" data-edge-key="8" data-edge-id="events-high" class="fm-1">
+    <path data-composition-edge-from="worker_a" data-composition-edge-to="monitor" data-composition-edge-id="events-high" data-composition-points="630.5999999999999,516;947,516" d="M 630.5999999999999 516 L 947 516" stroke-width="1.4" marker-end="url(#arrowhead-dashed)" class="fm-19" />
+    <g class="fm-1">
+      <rect x="725.5999999999999" y="496" width="126.4" height="16" rx="3" class="fm-10" />
+      <text x="788.8" y="506" font-size="9" text-anchor="middle" class="fm-20">events tagged report#2</text>
+    </g>
+  </g>
+  <g data-edge-from="worker_b" data-edge-to="monitor" data-edge-label="events tagged report" data-edge-key="9" data-edge-id="events-low" class="fm-1">
+    <path data-composition-edge-from="worker_b" data-composition-edge-to="monitor" data-composition-edge-id="events-low" data-composition-points="795.8,558;947,558" d="M 795.8 558 L 947 558" stroke-width="1.4" marker-end="url(#arrowhead-dashed)" class="fm-19" />
+    <g class="fm-1">
+      <rect x="813.4" y="538" width="116" height="16" rx="3" class="fm-10" />
+      <text x="871.4" y="548" font-size="9" text-anchor="middle" class="fm-20">events tagged report</text>
+    </g>
+  </g>
+  <g data-edge-from="worker_b" data-edge-to="queue" data-edge-label="LOW may finish first" data-edge-key="10" data-edge-id="finish-low" class="fm-1">
+    <path data-composition-edge-from="worker_b" data-composition-edge-to="queue" data-composition-edge-id="finish-low" data-composition-points="781.8,600;465.4,600" d="M 781.8 600 L 465.4 600" stroke-width="1.4" stroke-dasharray="3,5" marker-end="url(#arrowhead)" class="fm-16" />
+    <g class="fm-1">
+      <rect x="565.5999999999999" y="580" width="116" height="16" rx="3" class="fm-10" />
+      <text x="623.5999999999999" y="590" font-size="9" text-anchor="middle" class="fm-17">LOW may finish first</text>
+    </g>
+  </g>
+  <g data-edge-from="worker_a" data-edge-to="queue" data-edge-label="HIGH may finish later" data-edge-key="11" data-edge-id="finish-high" class="fm-1">
+    <path data-composition-edge-from="worker_a" data-composition-edge-to="queue" data-composition-edge-id="finish-high" data-composition-points="616.5999999999999,642;465.4,642" d="M 616.5999999999999 642 L 465.4 642" stroke-width="1.4" stroke-dasharray="3,5" marker-end="url(#arrowhead)" class="fm-16" />
+    <g class="fm-1">
+      <rect x="480.4" y="622" width="121.2" height="16" rx="3" class="fm-10" />
+      <text x="541" y="632" font-size="9" text-anchor="middle" class="fm-17">HIGH may finish later</text>
+    </g>
+  </g>
+  <g data-edge-from="queue" data-edge-to="forge" data-edge-label="results[0]=report#2 · results[1]=report" data-edge-key="12" data-edge-id="ordered-results" class="fm-1">
+    <path data-composition-edge-from="queue" data-composition-edge-to="forge" data-composition-edge-id="ordered-results" data-composition-points="451.4,684;300.2,684" d="M 451.4 684 L 300.2 684" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)" class="fm-18" />
+    <g class="fm-1">
+      <rect x="268.4" y="664" width="214.8" height="16" rx="3" class="fm-10" />
+      <text x="375.79999999999995" y="674" font-size="9" text-anchor="middle" class="fm-15">results[0]=report#2 · results[1]=report</text>
+    </g>
+  </g>
+  <g data-edge-from="forge" data-edge-to="caller" data-edge-label="priority claim order, not completion order" data-edge-key="13" data-edge-id="return-results" class="fm-1">
+    <path data-composition-edge-from="forge" data-composition-edge-to="caller" data-composition-edge-id="return-results" data-composition-points="286.2,726;135,726" d="M 286.2 726 L 135 726" stroke-width="1.4" stroke-dasharray="3,5" marker-end="url(#arrowhead)" class="fm-16" />
+    <g class="fm-1">
+      <rect x="95.39999999999999" y="706" width="230.4" height="16" rx="3" class="fm-10" />
+      <text x="210.6" y="716" font-size="9" text-anchor="middle" class="fm-17">priority claim order, not completion order</text>
+    </g>
+  </g>
+  <g data-graph-role="segment-label" data-segment-id="0" class="fm-1">
+    <rect x="56" y="138" width="128.4" height="18" rx="3" class="fm-10" />
+    <text x="62" y="151" font-size="9" font-weight="600" class="fm-21">Submit in either order</text>
+  </g>
+  <g data-graph-role="segment-label" data-segment-id="1" class="fm-1">
+    <rect x="56" y="302" width="216.8" height="18" rx="3" class="fm-10" />
+    <text x="62" y="315" font-size="9" font-weight="600" class="fm-21">Claim by priority; execute concurrently</text>
+  </g>
+  <g data-graph-role="segment-label" data-segment-id="2" class="fm-1">
+    <rect x="56" y="634" width="123.2" height="18" rx="3" class="fm-10" />
+    <text x="62" y="647" font-size="9" font-weight="600" class="fm-21">Return in claim order</text>
+  </g>
+  <g id="node-caller" data-node-id="caller" data-node-label="Caller" tabindex="0" role="button" aria-label="Focus Caller, submits work, Sequence participant" aria-pressed="false" data-node-kind="external" data-node-sublabel="submits work" data-node-context="Sequence participant" class="fm-1">
+    <title class="fm-1">Caller · submits work · Sequence participant</title>
+    <rect x="62" y="72" width="132" height="54" rx="6" class="fm-10" />
+    <rect x="62" y="72" width="132" height="54" rx="6" stroke-width="1.5" class="fm-22" />
+    <g aria-hidden="true" data-semantic-sigil="external" transform="translate(68 78) scale(0.6875)" class="fm-23">
+      <rect x="2.5" y="5" width="8.5" height="8" rx="1.5" class="fm-24" />
+      <path d="M8 2.5h5.5V8M13.5 2.5 7.5 8.5" class="fm-24" />
+    </g>
+    <text data-node-label="" x="128" y="94" font-size="11" font-weight="600" text-anchor="middle" class="fm-25">Caller</text>
+    <text x="128" y="111" font-size="7" text-anchor="middle" class="fm-26">submits work</text>
+  </g>
+  <g id="node-forge" data-node-id="forge" data-node-label="Forge" tabindex="0" role="button" aria-label="Focus Forge, public API, Sequence participant" aria-pressed="false" data-node-kind="backend" data-node-sublabel="public API" data-node-context="Sequence participant" class="fm-1">
+    <title class="fm-1">Forge · public API · Sequence participant</title>
+    <rect x="227.2" y="72" width="132" height="54" rx="6" class="fm-10" />
+    <rect x="227.2" y="72" width="132" height="54" rx="6" stroke-width="1.5" class="fm-27" />
+    <g aria-hidden="true" data-semantic-sigil="backend" transform="translate(233.2 78) scale(0.6875)" class="fm-28">
+      <path d="M6 3 3 8l3 5M10 3l3 5-3 5" class="fm-29" />
+    </g>
+    <text data-node-label="" x="293.2" y="94" font-size="11" font-weight="600" text-anchor="middle" class="fm-25">Forge</text>
+    <text x="293.2" y="111" font-size="7" text-anchor="middle" class="fm-26">public API</text>
+  </g>
+  <g id="node-queue" data-node-id="queue" data-node-label="BuildQueue" tabindex="0" role="button" aria-label="Focus BuildQueue, priority claims, Sequence participant" aria-pressed="false" data-node-kind="messagebus" data-node-sublabel="priority claims" data-node-context="Sequence participant" class="fm-1">
+    <title class="fm-1">BuildQueue · priority claims · Sequence participant</title>
+    <rect x="392.4" y="72" width="132" height="54" rx="6" class="fm-10" />
+    <rect x="392.4" y="72" width="132" height="54" rx="6" stroke-width="1.5" class="fm-30" />
+    <g aria-hidden="true" data-semantic-sigil="messagebus" transform="translate(398.4 78) scale(0.6875)" class="fm-31">
+      <path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11" class="fm-32" />
+      <circle cx="5" cy="4.5" r="1" class="fm-33" />
+      <circle cx="10.5" cy="8" r="1" class="fm-33" />
+      <circle cx="7" cy="11.5" r="1" class="fm-33" />
+    </g>
+    <text data-node-label="" x="458.4" y="94" font-size="11" font-weight="600" text-anchor="middle" class="fm-25">BuildQueue</text>
+    <text x="458.4" y="111" font-size="7" text-anchor="middle" class="fm-26">priority claims</text>
+  </g>
+  <g id="node-worker_a" data-node-id="worker_a" data-node-label="Worker A" tabindex="0" role="button" aria-label="Focus Worker A, HIGH recipe, Sequence participant" aria-pressed="false" data-node-kind="backend" data-node-sublabel="HIGH recipe" data-node-context="Sequence participant" class="fm-1">
+    <title class="fm-1">Worker A · HIGH recipe · Sequence participant</title>
+    <rect x="557.5999999999999" y="72" width="132" height="54" rx="6" class="fm-10" />
+    <rect x="557.5999999999999" y="72" width="132" height="54" rx="6" stroke-width="1.5" class="fm-27" />
+    <g aria-hidden="true" data-semantic-sigil="backend" transform="translate(563.5999999999999 78) scale(0.6875)" class="fm-28">
+      <path d="M6 3 3 8l3 5M10 3l3 5-3 5" class="fm-29" />
+    </g>
+    <text data-node-label="" x="623.5999999999999" y="94" font-size="11" font-weight="600" text-anchor="middle" class="fm-25">Worker A</text>
+    <text x="623.5999999999999" y="111" font-size="7" text-anchor="middle" class="fm-26">HIGH recipe</text>
+  </g>
+  <g id="node-worker_b" data-node-id="worker_b" data-node-label="Worker B" tabindex="0" role="button" aria-label="Focus Worker B, LOW recipe, Sequence participant" aria-pressed="false" data-node-kind="backend" data-node-sublabel="LOW recipe" data-node-context="Sequence participant" class="fm-1">
+    <title class="fm-1">Worker B · LOW recipe · Sequence participant</title>
+    <rect x="722.8" y="72" width="132" height="54" rx="6" class="fm-10" />
+    <rect x="722.8" y="72" width="132" height="54" rx="6" stroke-width="1.5" class="fm-27" />
+    <g aria-hidden="true" data-semantic-sigil="backend" transform="translate(728.8 78) scale(0.6875)" class="fm-28">
+      <path d="M6 3 3 8l3 5M10 3l3 5-3 5" class="fm-29" />
+    </g>
+    <text data-node-label="" x="788.8" y="94" font-size="11" font-weight="600" text-anchor="middle" class="fm-25">Worker B</text>
+    <text x="788.8" y="111" font-size="7" text-anchor="middle" class="fm-26">LOW recipe</text>
+  </g>
+  <g id="node-monitor" data-node-id="monitor" data-node-label="BuildMonitor" tabindex="0" role="button" aria-label="Focus BuildMonitor, ticket events, Sequence participant" aria-pressed="false" data-node-kind="database" data-node-sublabel="ticket events" data-node-context="Sequence participant" class="fm-1">
+    <title class="fm-1">BuildMonitor · ticket events · Sequence participant</title>
+    <rect x="888" y="72" width="132" height="54" rx="6" class="fm-10" />
+    <rect x="888" y="72" width="132" height="54" rx="6" stroke-width="1.5" class="fm-34" />
+    <g aria-hidden="true" data-semantic-sigil="database" transform="translate(894 78) scale(0.6875)" class="fm-35">
+      <ellipse cx="8" cy="4" rx="5" ry="2" class="fm-36" />
+      <path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4M3 8c0 1.1 2.2 2 5 2s5-.9 5-2" class="fm-36" />
+    </g>
+    <text data-node-label="" x="954" y="94" font-size="11" font-weight="600" text-anchor="middle" class="fm-25">BuildMonitor</text>
+    <text x="954" y="111" font-size="7" text-anchor="middle" class="fm-26">ticket events</text>
+  </g>
+  <g data-legend="" class="fm-1">
+    <text x="40" y="786" font-size="12" font-weight="650" class="fm-37">Legend</text>
+    <g data-legend-semantic-kind="emphasis" data-legend-x="40" data-legend-baseline="806" data-legend-width="78" class="fm-1">
+      <path d="M 40 803 L 74 803" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)" class="fm-18" />
+      <text x="83" y="806" font-size="10" font-weight="500" class="fm-38">request</text>
+    </g>
+    <g data-legend-semantic-kind="return" data-legend-x="140" data-legend-baseline="806" data-legend-width="73" class="fm-1">
+      <path d="M 140 803 L 174 803" stroke-width="1.4" stroke-dasharray="3,5" marker-end="url(#arrowhead)" class="fm-16" />
+      <text x="183" y="806" font-size="10" font-weight="500" class="fm-38">return</text>
+    </g>
+    <g data-legend-semantic-kind="dashed" data-legend-x="235" data-legend-baseline="806" data-legend-width="98" class="fm-1">
+      <path d="M 235 803 L 269 803" stroke-width="1.4" marker-end="url(#arrowhead-dashed)" class="fm-19" />
+      <text x="278" y="806" font-size="10" font-weight="500" class="fm-38">async trace</text>
+    </g>
+    <g data-legend-semantic-kind="default" data-legend-x="355" data-legend-baseline="806" data-legend-width="118" class="fm-1">
+      <path d="M 355 803 L 389 803" stroke-width="1.4" marker-end="url(#arrowhead)" class="fm-14" />
+      <text x="398" y="806" font-size="10" font-weight="500" class="fm-38">default message</text>
+    </g>
+  </g>
+</svg>
