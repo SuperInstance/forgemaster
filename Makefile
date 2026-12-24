@@ -256,13 +256,14 @@ core-setup:
 	$(PYTHON3) -m pip install -e ".[dev]"
 
 core-lint:
-	$(PYTHON3) -m ruff check forgemaster examples/quick_start.py tests/test_v02.py
+	$(PYTHON3) -m ruff check forgemaster examples/quick_start.py examples/visual_tour.py tests/test_v02.py
 
 core-test:
 	$(PYTHON3) -m pytest tests/test_*.py --cov=forgemaster --cov-report=term-missing
 
 core-example:
 	$(PYTHON3) examples/quick_start.py
+	$(PYTHON3) examples/visual_tour.py
 
 core-build:
 	$(PYTHON3) -m build
@@ -379,7 +380,7 @@ help:
 	@echo "  core-check      — Lint, test, run the example, and build Python packages"
 	@echo "  core-test       — Run core Python tests with coverage"
 	@echo "  core-lint       — Lint the Python core and maintained example"
-	@echo "  core-example    — Run the executable Python quick start"
+	@echo "  core-example    — Run the quick start and visual documentation tour"
 	@echo "  core-build      — Build the Python wheel and source distribution"
 	@echo "  all             — Build everything (C + CUDA + Rust)"
 	@echo "  c               — C targets: libfluxisa.a/so, libsonarvision.a, benchmark_csp"
