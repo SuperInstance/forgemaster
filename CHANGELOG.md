@@ -1,37 +1,66 @@
 # Changelog
 
-All notable changes to Forgemaster will be documented in this file.
+All notable changes to Forgemaster are documented in this file. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the Python package uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
-and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+## [0.2.0] - 2026-12-24
+
+### Added
+
+- Opt-in parallel recipe execution through `BuildQueue.drain(parallel=True)` and `Forge.build_all(parallel=True)`, with configurable worker limits and results in priority claim order.
+- Queue-wide default retries. `Step(retries=None)` inherits the default, while `retries=0` explicitly disables retries.
+- Readable unique tickets for duplicate recipe names, exact-ticket cancellation, `cancel_recipe(name)`, and `Forge.reset_ticket(ticket)`.
+- Build-result fields for tickets, failed steps, skipped steps, per-step attempts, and elapsed time.
+- Validation for recipe/step fields, worker counts, retry policy, event capacity, and artifact TTL.
+- `Forge.expire_artifacts()` to mark expired ready artifacts stale and record events without deleting files.
+- Ticket-specific monitor queries, monotonic per-ticket timings, skipped/cancelled/stale event kinds, and per-build summary counts.
+- A `py.typed` marker, development dependencies, Ruff and coverage configuration, and wheel/sdist build verification.
+- Forty-seven regression tests for the new contracts, including real parallel overlap and duplicate-name safety.
+
+### Changed
+
+- `Forge` and `BuildQueue` now share one execution implementation. Queue, monitor, and orchestrator registries are protected for concurrent use.
+- Sequential execution remains the default; `max_workers` takes effect when parallel draining is explicitly requested.
+- Step and recipe structural fingerprints now use canonical JSON and full SHA-256 digests. Runtime state and callable implementation code remain excluded.
+- Artifact content digests now contain all 64 SHA-256 hexadecimal characters instead of a truncated value.
+- Missing artifact content clears stale digest/size metadata, `age_seconds(now=0)` works correctly, and serialization returns defensive copies.
+- The README, contributor guide, and quick-start example now describe the executable Python API rather than nonexistent compiler and FLUX/Rust workflows.
+- Added focused `core-setup`, `core-lint`, `core-test`, `core-example`, `core-build`, and `core-check` Makefile targets.
+
+### Compatibility notes
+
+- Duplicate submissions now return `name`, `name#2`, and so on rather than returning the same name repeatedly. Internal terminal state is keyed by these tickets.
+- Consumers comparing artifact digests to 40-character strings must accept full 64-character SHA-256 values.
+- The default `Step.retries` value is now `None` so it can inherit the queue default. Existing explicit retry counts, including `0`, retain their meaning.
+
+### Known limitations
+
+- State is in memory only; there is no persistence, distributed coordination, or durable recovery.
+- `Step.timeout` remains declarative and is not enforced. Arbitrary in-process callables cannot be safely cancelled by abandoning a thread.
+- `constraint_profile` is metadata included in fingerprints, not an enforcement or hardware-routing mechanism.
+- Fingerprints and content digests are not signatures, provenance attestations, or proof-carrying guarantees.
+- Actions execute in-process and are not a sandbox for untrusted code.
 
 ## [0.1.1] - 2026-08-07
 
 ### Fixed
-- **Stale error on retry success** — `_execute_step` now clears `step.error` when a retry succeeds, preventing stale error messages from earlier attempts. (queue.py)
-- **Uninformative error on False return** — When a step's action returns `False` instead of raising, `step.error` is now set to a descriptive message instead of remaining `None`. (queue.py)
-- **Transitive dependency execution** — `Forge.build_one` and `BuildQueue.execute_one` now check for both `FAILED` and `SKIPPED` upstream steps, preventing execution of steps whose dependencies were transitively skipped due to upstream failures. (forge.py, queue.py)
+
+- Cleared stale errors when a retry succeeded.
+- Added a descriptive error when a step action returned `False`.
+- Prevented execution of steps whose dependencies were transitively skipped after an upstream failure.
 
 ### Added
-- 27 new tests covering bug fixes, transitive dependency skipping, error propagation, empty recipe handling, and more. (tests/test_bugfixes.py)
-- CI now runs the full pytest suite in addition to the differential test harness. (.github/workflows/ci.yml)
+
+- Twenty-seven regression tests covering bug fixes, transitive dependency skipping, error propagation, and empty recipes.
 
 ## [0.1.0] - 2024-06-18
 
 ### Added
-- **Recipe** — Declarative build specification with topological sorting, cycle detection, and content-addressable fingerprints.
-- **Step** — Individual build unit with dependency tracking, configurable retries, and timeout support.
-- **BuildQueue** — Priority queue with `CRITICAL`/`HIGH`/`NORMAL`/`LOW`/`BACKGROUND` levels, FIFO within each priority.
-- **Forge** — Top-level orchestrator binding recipes, queue, artifacts, and monitoring into a single API.
-- **Artifact** — Build output tracking with SHA-256 content digests, state machine (`UNKNOWN → BUILDING → READY/STALE/FAILED`), and metadata.
-- **BuildMonitor** — Ring-buffer event log with per-recipe event lookup, step timing, and build summaries.
-- **Dockerfile** and **Makefile** for reproducible builds.
-- PLATO bridge for curriculum-aware compilation.
-- Flux ISA and CUDA experiment harnesses.
-- CT-demo constraint solver in Rust.
-- 36 tests covering recipes, artifacts, queue, monitor, and forge integration.
 
-### Known Limitations
-- `max_workers` is accepted but execution is currently sequential.
-- No persistent storage — queue and monitor state are in-memory only.
-- No timeout enforcement on `Step.action`.
+- Recipes, dependency-aware steps, a priority queue, artifact metadata, monitoring, and the `Forge` orchestration facade.
+- Docker and Makefile support for the repository's broader experiments.
+
+### Known limitations
+
+- `max_workers` was accepted but execution was sequential.
+- Queue and monitor state was in-memory only.
+- `Step.timeout` was stored but not enforced.
