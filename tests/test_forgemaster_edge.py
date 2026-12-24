@@ -47,7 +47,7 @@ class TestArtifactComputeDigest(unittest.TestCase):
         art = Artifact(name="test", path="/tmp/test", recipe_name="r1")
         content = b"hello world"
         digest = art.compute_digest(content)
-        self.assertEqual(len(digest), 40)  # truncated sha256
+        self.assertEqual(len(digest), 64)  # full sha256
         self.assertEqual(art.size_bytes, len(content))
         self.assertEqual(art.state, ArtifactState.READY)
 
@@ -313,9 +313,9 @@ class TestQueueEdgeCases(unittest.TestCase):
         recipe.add_step(Step(name="s1", action=lambda: True))
         t1 = q.submit(recipe)
         t2 = q.submit(recipe)
-        # Both should return recipe name as ticket
+        # Duplicate names receive unique, readable tickets.
         self.assertEqual(t1, "r1")
-        self.assertEqual(t2, "r1")
+        self.assertEqual(t2, "r1#2")
         # Both in queue
         self.assertEqual(q.pending_count, 2)
 
