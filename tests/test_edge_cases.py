@@ -48,7 +48,7 @@ class TestArtifactEdgeCases:
     def test_compute_digest_empty_bytes(self):
         a = Artifact(name="x", path="/tmp/x", recipe_name="r")
         digest = a.compute_digest(b"")
-        assert len(digest) == 40
+        assert len(digest) == 64
         assert a.size_bytes == 0
         assert a.state == ArtifactState.READY
 
