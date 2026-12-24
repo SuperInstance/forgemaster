@@ -361,6 +361,7 @@ endif
 publish-for-real:
 	@echo "$(R)[PUBLISH]$(E) Publishing ALL Rust crates for real..."
 	@for crate in $(RUST_PRESENT); do \
+	    echo "$(G)[PUBLISH]$(E) $$crate"; \
 	    cd $$crate && $(CARGO) publish || exit 1; \
 	    cd - > /dev/null; \
 	done
