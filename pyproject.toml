@@ -1,23 +1,68 @@
 [build-system]
-requires = ["setuptools>=68.0"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "forgemaster"
-version = "0.1.0"
-description = "Constraint-aware build orchestration for the SuperInstance fleet"
+version = "0.2.0"
+description = "Dependency-aware, in-memory Python build orchestration"
 readme = "README.md"
 requires-python = ">=3.10"
-license = {text = "MIT"}
+license = "MIT"
+license-files = ["LICENSE"]
 dependencies = []
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Software Development :: Build Tools",
+    "Typing :: Typed",
+]
 
 [project.urls]
 Repository = "https://github.com/SuperInstance/forgemaster"
+Changelog = "https://github.com/SuperInstance/forgemaster/blob/main/CHANGELOG.md"
 
 [project.optional-dependencies]
 test = [
-    "pytest==9.1.1",
+    "pytest>=8.3",
+    "pytest-cov>=6",
+]
+dev = [
+    "build>=1.2",
+    "pytest>=8.3",
+    "pytest-cov>=6",
+    "ruff>=0.9",
 ]
 
 [tool.setuptools]
 packages = ["forgemaster"]
+
+[tool.setuptools.package-data]
+forgemaster = ["py.typed"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "UP", "B", "BLE"]
+
+[tool.coverage.run]
+branch = true
+data_file = "build/coverage/.coverage"
+source = ["forgemaster"]
+
+[tool.coverage.report]
+show_missing = true
+fail_under = 95
+exclude_lines = [
+    "pragma: no cover",
+    "if TYPE_CHECKING:",
+]

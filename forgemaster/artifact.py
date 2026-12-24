@@ -1,9 +1,10 @@
-"""Artifact — Build output tracking with content-addressable identity."""
+"""Build-output metadata with full SHA-256 content identity."""
 
 from __future__ import annotations
 
 import hashlib
 import time
+from copy import deepcopy
 from dataclasses import dataclass, field
 from enum import Enum
 from typing import Any
@@ -19,7 +20,7 @@ class ArtifactState(Enum):
 
 @dataclass
 class Artifact:
-    """Tracks a build output — binary, image, package, or derived artifact."""
+    """Metadata for a build output; Forgemaster does not manage file contents."""
 
     name: str
     path: str
@@ -33,12 +34,15 @@ class Artifact:
     metadata: dict[str, Any] = field(default_factory=dict)
 
     def compute_digest(self, content: bytes | None = None) -> str:
-        if content is not None:
-            self.digest = hashlib.sha256(content).hexdigest()[:40]
-            self.size_bytes = len(content)
-            self.state = ArtifactState.READY
-        else:
+        """Hash supplied content, or mark the artifact stale when it is absent."""
+        if content is None:
+            self.digest = ""
+            self.size_bytes = 0
             self.state = ArtifactState.STALE
+            return self.digest
+        self.digest = hashlib.sha256(content).hexdigest()
+        self.size_bytes = len(content)
+        self.state = ArtifactState.READY
         return self.digest
 
     def mark_ready(self, digest: str, size_bytes: int) -> None:
@@ -53,18 +57,20 @@ class Artifact:
         return self.state in (ArtifactState.READY, ArtifactState.BUILDING)
 
     def age_seconds(self, now: float | None = None) -> float:
-        return (now or time.time()) - self.created_at
+        current_time = time.time() if now is None else now
+        return current_time - self.created_at
 
     def to_dict(self) -> dict[str, Any]:
+        """Serialize metadata without exposing mutable tags or metadata."""
         return {
             "name": self.name,
             "path": self.path,
             "recipe_name": self.recipe_name,
-            "tags": self.tags,
+            "tags": list(self.tags),
             "state": self.state.value,
             "digest": self.digest,
             "size_bytes": self.size_bytes,
             "build_time_ms": self.build_time_ms,
             "created_at": self.created_at,
-            "metadata": self.metadata,
+            "metadata": deepcopy(self.metadata),
         }

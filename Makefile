@@ -248,6 +248,28 @@ endef
 $(foreach crate,$(RUST_PRESENT),$(eval $(call RUST_CRATE_RULE,$(crate))))
 
 # =============================================================================
+# PYTHON CORE
+# =============================================================================
+.PHONY: core-setup core-test core-lint core-example core-build core-check
+
+core-setup:
+	$(PYTHON3) -m pip install -e ".[dev]"
+
+core-lint:
+	$(PYTHON3) -m ruff check forgemaster examples/quick_start.py tests/test_v02.py
+
+core-test:
+	$(PYTHON3) -m pytest tests/test_*.py --cov=forgemaster --cov-report=term-missing
+
+core-example:
+	$(PYTHON3) examples/quick_start.py
+
+core-build:
+	$(PYTHON3) -m build
+
+core-check: core-lint core-test core-example core-build
+
+# =============================================================================
 # TEST
 # =============================================================================
 test: test-c test-cuda test-rust
@@ -353,6 +375,12 @@ help:
 	@echo "═══════════════════════════"
 	@echo ""
 	@echo "$(B)Targets:$(E)"
+	@echo "  core-setup      — Install the Python core with development tools"
+	@echo "  core-check      — Lint, test, run the example, and build Python packages"
+	@echo "  core-test       — Run core Python tests with coverage"
+	@echo "  core-lint       — Lint the Python core and maintained example"
+	@echo "  core-example    — Run the executable Python quick start"
+	@echo "  core-build      — Build the Python wheel and source distribution"
 	@echo "  all             — Build everything (C + CUDA + Rust)"
 	@echo "  c               — C targets: libfluxisa.a/so, libsonarvision.a, benchmark_csp"
 	@echo "  cuda            — CUDA targets: nqueens_cuda, test_flux_cuda"

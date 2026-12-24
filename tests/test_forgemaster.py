@@ -99,7 +99,7 @@ class TestArtifact:
     def test_compute_digest(self):
         a = Artifact(name="bin", path="/tmp/bin", recipe_name="r")
         digest = a.compute_digest(b"hello world")
-        assert len(digest) == 40
+        assert len(digest) == 64
         assert a.state == ArtifactState.READY
         assert a.size_bytes == 11
 
