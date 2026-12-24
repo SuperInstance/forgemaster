@@ -1,112 +1,60 @@
-"""
-Forgemaster Quick Example — Build a simple recipe.
+"""Executable Forgemaster example; install the package before running this file."""
 
-This example creates a Recipe with dependency-aware steps, submits it
-to the Forge, and monitors the build. It's the minimal "hello world"
-for constraint-aware agentic compilation.
-
-Run: python examples/quick_start.py
-"""
-
-import sys, os
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', 'build', 'lib'))
-
-from forgemaster import (
-    Artifact, ArtifactState,
-    BuildMonitor,
-    BuildQueue, Priority,
-    Forge,
-    Recipe, Step,
-)
+from forgemaster import Artifact, Forge, ForgeConfig, Recipe, Step
 
 
-def build_a_boat():
-    """A demo recipe: build a boat from parts, test it, deploy it."""
+def main() -> None:
+    """Build a small dependency graph through the public Forge API."""
+    completed_in_order = []
 
-    # ── Define steps with dependencies ──────────────────────────
+    def action(name):
+        def run():
+            completed_in_order.append(name)
+            return True
 
-    cut_wood = Step(
-        name="cut-wood",
-        action=lambda: True,
-    )
-
-    forge_nails = Step(
-        name="forge-nails",
-        action=lambda: True,
-    )
-
-    assemble_hull = Step(
-        name="assemble-hull",
-        action=lambda: True,
-        depends_on=["cut-wood", "forge-nails"],
-    )
-
-    waterproof = Step(
-        name="waterproof-seams",
-        action=lambda: True,
-        depends_on=["assemble-hull"],
-    )
-
-    sea_trial = Step(
-        name="sea-trial",
-        action=lambda: True,
-        depends_on=["waterproof-seams"],
-    )
-
-    # ── Create the recipe ───────────────────────────────────────
+        return run
 
     recipe = Recipe(
-        name="build-skiff-v1",
-        steps=[cut_wood, forge_nails, assemble_hull, waterproof, sea_trial],
-        tags=["boat", "era-1", "demo"],
+        name="build-skiff",
+        tags=["demo"],
+        steps=[
+            Step("cut-wood", action("cut-wood")),
+            Step("forge-nails", action("forge-nails")),
+            Step(
+                "assemble-hull",
+                action("assemble-hull"),
+                depends_on=["cut-wood", "forge-nails"],
+            ),
+            Step("waterproof-seams", action("waterproof-seams"), depends_on=["assemble-hull"]),
+            Step("sea-trial", action("sea-trial"), depends_on=["waterproof-seams"]),
+        ],
+        # Metadata is fingerprinted, not enforced as a resource limit.
         constraint_profile={"max_memory_mb": 128},
     )
 
-    # ── Verify dependency ordering ──────────────────────────────
+    forge = Forge(ForgeConfig(retry_default=1))
+    ticket = forge.submit(recipe, submitted_by="quick-start")
+    result = forge.build_one()
+    if not result["success"]:
+        raise RuntimeError(f"Demo build failed: {result['errors']}")
 
-    order = recipe.topological_order()
-    print("Build order:")
-    for i, step in enumerate(order, 1):
-        deps = ", ".join(step.depends_on) or "(none)"
-        print(f"  {i}. {step.name} ← depends: {deps}")
-
-    # ── Simulate execution ──────────────────────────────────────
-
-    completed = set()
-    print("\nExecuting:")
-    for step in order:
-        deps_ok = all(d in completed for d in step.depends_on)
-        print(f"  → {step.name} (deps satisfied: {deps_ok})")
-        step.status = StepStatus.SUCCEEDED
-        completed.add(step.name)
-
-    print(f"\n✅ Recipe '{recipe.name}' completed: {len(completed)} steps")
-    print(f"   Fingerprint: {recipe.fingerprint()}")
-
-    # ── Show ready_steps mechanic ───────────────────────────────
-
-    # Reset and simulate partial completion
-    fresh = Recipe(
-        name="build-skiff-v2",
-        steps=[
-            Step(name="a", action=lambda: True),
-            Step(name="b", action=lambda: True, depends_on=["a"]),
-            Step(name="c", action=lambda: True, depends_on=["a"]),
-            Step(name="d", action=lambda: True, depends_on=["b", "c"]),
-        ],
+    artifact = Artifact(
+        name="skiff-plan",
+        path="build/skiff-plan.txt",
+        recipe_name=recipe.name,
+        tags=["demo"],
     )
+    artifact.compute_digest(b"Forgemaster quick-start skiff plan\n")
+    forge.register_artifact(artifact)
 
-    print(f"\nPartial execution simulation for '{fresh.name}':")
-    ready = fresh.ready_steps(set())
-    print(f"  Initially ready: {[s.name for s in ready]}")
-
-    ready = fresh.ready_steps({"a"})
-    print(f"  After 'a' completes: {[s.name for s in ready]}")
-
-    ready = fresh.ready_steps({"a", "b", "c"})
-    print(f"  After 'a','b','c': {[s.name for s in ready]}")
+    print(f"Ticket: {ticket}")
+    print(f"Executed in dependency order: {completed_in_order}")
+    print(f"Completed steps: {result['completed_steps']}")
+    print(f"Elapsed: {result['build_time_ms']} ms")
+    print(f"Recipe fingerprint: {recipe.fingerprint()}")
+    print(f"Artifact SHA-256: {artifact.digest}")
+    print(f"Monitor summary: {forge.monitor.summary(recipe.name)}")
 
 
 if __name__ == "__main__":
-    from forgemaster.recipe import StepStatus  # local import for demo
-    build_a_boat()
+    main()
