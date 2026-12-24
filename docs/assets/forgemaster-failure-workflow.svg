@@ -1,0 +1,202 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1092 534" role="img" lang="en" aria-labelledby="archify-diagram-title archify-diagram-description" width="1092" height="534">
+  <style>.fm-0{fill:rgb(248, 250, 252);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-1{fill:rgb(0, 0, 0);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-2{fill:rgb(148, 163, 184);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-3{fill:rgb(5, 150, 105);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-4{fill:rgb(225, 29, 72);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-5{fill:rgb(124, 58, 237);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-6{fill:none;fill-opacity:1;stroke:rgb(226, 232, 240);stroke-opacity:1;stroke-width:0.5px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-7{fill:url("#grid");fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-8{fill:rgba(248, 250, 252, 0.65);fill-opacity:1;stroke:rgb(203, 213, 225);stroke-opacity:1;stroke-width:1px;stroke-dasharray:6px, 6px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-9{fill:rgb(148, 163, 184);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:10px;font-weight:600;text-anchor:start;dominant-baseline:auto;display:block}
+.fm-10{fill:none;fill-opacity:1;stroke:rgb(5, 150, 105);stroke-opacity:1;stroke-width:1.1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-11{fill:rgb(255, 255, 255);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-12{fill:rgb(5, 150, 105);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:8px;font-weight:600;text-anchor:middle;dominant-baseline:auto;display:block}
+.fm-13{fill:none;fill-opacity:1;stroke:rgb(225, 29, 72);stroke-opacity:1;stroke-width:1.1px;stroke-dasharray:5px, 5px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-14{fill:rgb(225, 29, 72);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:8px;font-weight:600;text-anchor:middle;dominant-baseline:auto;display:block}
+.fm-15{fill:none;fill-opacity:1;stroke:rgb(124, 58, 237);stroke-opacity:1;stroke-width:1.1px;stroke-dasharray:4px, 4px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-16{fill:rgb(234, 88, 12);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:8px;font-weight:600;text-anchor:middle;dominant-baseline:auto;display:block}
+.fm-17{fill:none;fill-opacity:1;stroke:rgb(5, 150, 105);stroke-opacity:1;stroke-width:1.8px;stroke-linecap:butt;stroke-linejoin:miter;marker-end:url("#arrowhead-emphasis");font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-18{fill:none;fill-opacity:1;stroke:rgb(225, 29, 72);stroke-opacity:1;stroke-width:1.4px;stroke-dasharray:5px, 5px;stroke-linecap:butt;stroke-linejoin:miter;marker-end:url("#arrowhead-security");font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-19{fill:none;fill-opacity:1;stroke:rgb(148, 163, 184);stroke-opacity:1;stroke-width:1.4px;stroke-linecap:butt;stroke-linejoin:miter;marker-end:url("#arrowhead");font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-20{fill:none;fill-opacity:1;stroke:rgb(124, 58, 237);stroke-opacity:1;stroke-width:1.4px;stroke-dasharray:4px, 4px;stroke-linecap:butt;stroke-linejoin:miter;marker-end:url("#arrowhead-dashed");font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-21{fill:rgba(52, 211, 153, 0.18);fill-opacity:1;stroke:rgb(5, 150, 105);stroke-opacity:1;stroke-width:1.5px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-22{fill:none;fill-opacity:1;stroke:rgb(5, 150, 105);stroke-opacity:1;stroke-width:1.35px;stroke-linecap:round;stroke-linejoin:round;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto;opacity:0.76}
+.fm-23{fill:none;fill-opacity:1;stroke:rgb(5, 150, 105);stroke-opacity:1;stroke-width:1.35px;stroke-linecap:round;stroke-linejoin:round;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-24{fill:rgb(15, 23, 42);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:11px;font-weight:600;text-anchor:middle;dominant-baseline:auto;display:block}
+.fm-25{fill:rgb(100, 116, 139);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:8px;font-weight:400;text-anchor:middle;dominant-baseline:auto;display:block}
+.fm-26{fill:rgb(5, 150, 105);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:7px;font-weight:400;text-anchor:middle;dominant-baseline:auto;display:block}
+.fm-27{fill:rgba(251, 113, 133, 0.15);fill-opacity:1;stroke:rgb(225, 29, 72);stroke-opacity:1;stroke-width:1.5px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-28{fill:none;fill-opacity:1;stroke:rgb(225, 29, 72);stroke-opacity:1;stroke-width:1.35px;stroke-linecap:round;stroke-linejoin:round;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto;opacity:0.76}
+.fm-29{fill:none;fill-opacity:1;stroke:rgb(225, 29, 72);stroke-opacity:1;stroke-width:1.35px;stroke-linecap:round;stroke-linejoin:round;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-30{fill:rgb(225, 29, 72);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:7px;font-weight:400;text-anchor:middle;dominant-baseline:auto;display:block}
+.fm-31{fill:rgba(148, 163, 184, 0.18);fill-opacity:1;stroke:rgb(100, 116, 139);stroke-opacity:1;stroke-width:1.5px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-32{fill:none;fill-opacity:1;stroke:rgb(100, 116, 139);stroke-opacity:1;stroke-width:1.35px;stroke-linecap:round;stroke-linejoin:round;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto;opacity:0.76}
+.fm-33{fill:none;fill-opacity:1;stroke:rgb(100, 116, 139);stroke-opacity:1;stroke-width:1.35px;stroke-linecap:round;stroke-linejoin:round;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-34{fill:rgb(100, 116, 139);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:7px;font-weight:400;text-anchor:middle;dominant-baseline:auto;display:block}
+.fm-35{fill:rgba(167, 139, 250, 0.2);fill-opacity:1;stroke:rgb(124, 58, 237);stroke-opacity:1;stroke-width:1.5px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-36{fill:none;fill-opacity:1;stroke:rgb(124, 58, 237);stroke-opacity:1;stroke-width:1.35px;stroke-linecap:round;stroke-linejoin:round;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto;opacity:0.76}
+.fm-37{fill:none;fill-opacity:1;stroke:rgb(124, 58, 237);stroke-opacity:1;stroke-width:1.35px;stroke-linecap:round;stroke-linejoin:round;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-38{fill:rgb(124, 58, 237);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:7px;font-weight:400;text-anchor:middle;dominant-baseline:auto;display:block}
+.fm-39{fill:rgb(5, 150, 105);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:8px;font-weight:400;text-anchor:middle;dominant-baseline:auto;display:block}
+.fm-40{fill:rgb(225, 29, 72);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:8px;font-weight:400;text-anchor:middle;dominant-baseline:auto;display:block}
+.fm-41{fill:rgb(124, 58, 237);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:8px;font-weight:400;text-anchor:middle;dominant-baseline:auto;display:block}
+.fm-42{fill:rgb(15, 23, 42);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:12px;font-weight:650;text-anchor:start;dominant-baseline:auto;display:block}
+.fm-43{fill:rgba(52, 211, 153, 0.18);fill-opacity:1;stroke:rgb(5, 150, 105);stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-44{fill:rgb(100, 116, 139);fill-opacity:1;stroke:none;stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:7.5px;font-weight:500;text-anchor:start;dominant-baseline:auto;display:block}
+.fm-45{fill:rgba(251, 113, 133, 0.15);fill-opacity:1;stroke:rgb(225, 29, 72);stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-46{fill:rgba(167, 139, 250, 0.2);fill-opacity:1;stroke:rgb(124, 58, 237);stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}
+.fm-47{fill:rgba(148, 163, 184, 0.18);fill-opacity:1;stroke:rgb(100, 116, 139);stroke-opacity:1;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto}</style>
+  <rect width="100%" height="100%" class="fm-0" />
+  <title id="archify-diagram-title" class="fm-1">Failure Skips Dependents, Not Independent Work</title>
+  <desc id="archify-diagram-description" class="fm-1">A workflow diagram generated by Archify.</desc>
+  <defs class="fm-1">
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto" class="fm-1">
+      <polygon points="0 0, 10 3.5, 0 7" class="fm-2" />
+    </marker>
+    <marker id="arrowhead-emphasis" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto" class="fm-1">
+      <polygon points="0 0, 10 3.5, 0 7" class="fm-3" />
+    </marker>
+    <marker id="arrowhead-security" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto" class="fm-1">
+      <polygon points="0 0, 10 3.5, 0 7" class="fm-4" />
+    </marker>
+    <marker id="arrowhead-dashed" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto" class="fm-1">
+      <polygon points="0 0, 10 3.5, 0 7" class="fm-5" />
+    </marker>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse" class="fm-1">
+      <path d="M 40 0 L 0 0 0 40" stroke-width="0.5" class="fm-6" />
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#grid)" class="fm-7" />
+  <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-0" x="40" y="52" width="1036" height="106" rx="10" stroke-width="1" class="fm-8" />
+  <text x="54" y="74" font-size="10" font-weight="600" class="fm-9">01 / Dependency chain</text>
+  <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-1" x="40" y="178" width="1036" height="106" rx="10" stroke-width="1" class="fm-8" />
+  <text x="54" y="200" font-size="10" font-weight="600" class="fm-9">02 / Independent branch</text>
+  <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-2" x="40" y="304" width="1036" height="106" rx="10" stroke-width="1" class="fm-8" />
+  <text x="54" y="326" font-size="10" font-weight="600" class="fm-9">03 / Reported outcome</text>
+  <line x1="80" y1="35" x2="356" y2="35" stroke-width="1.1" class="fm-10" />
+  <rect x="80" y="27" width="276" height="16" rx="4" class="fm-11" />
+  <text x="218" y="39" font-size="8" font-weight="600" text-anchor="middle" class="fm-12">Executed</text>
+  <line x1="466.79999999999995" y1="35" x2="824" y2="35" stroke-width="1.1" class="fm-13" />
+  <rect x="466.79999999999995" y="27" width="357.20000000000005" height="16" rx="4" class="fm-11" />
+  <text x="645.4" y="39" font-size="8" font-weight="600" text-anchor="middle" class="fm-14">Blocked descendants</text>
+  <line x1="852" y1="35" x2="944" y2="35" stroke-width="1.1" class="fm-15" />
+  <rect x="852" y="27" width="92" height="16" rx="4" class="fm-11" />
+  <text x="898" y="39" font-size="8" font-weight="600" text-anchor="middle" class="fm-16">Result</text>
+  <path data-edge-from="audit" data-edge-to="result" data-edge-label="completed" data-edge-key="0" data-edge-id="audit-result" data-composition-points="310,280;310,379;806,379" d="M 310 280 L 310 379 L 806 379" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)" class="fm-17" />
+  <path data-edge-from="migrate" data-edge-to="schema" data-edge-label="blocks" data-edge-key="1" data-edge-id="migrate-schema" data-composition-points="388,120;434.79999999999995,120" d="M 388 120 L 434.79999999999995 120" stroke-width="1.4" marker-end="url(#arrowhead-security)" class="fm-18" />
+  <path data-edge-from="prepare" data-edge-to="audit" data-edge-label="independent branch" data-edge-key="2" data-edge-id="prepare-audit" data-composition-points="48,120;32,120;32,300;310,300;310,280" d="M 48 120 L 32 120 L 32 300 L 310 300 L 310 280" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)" class="fm-17" />
+  <path data-edge-from="prepare" data-edge-to="migrate" data-edge-key="3" data-edge-id="prepare-migrate" data-composition-points="204,120;232,120" d="M 204 120 L 232 120" stroke-width="1.4" marker-end="url(#arrowhead)" class="fm-19" />
+  <path data-edge-from="schema" data-edge-to="serve" data-edge-label="blocks transitively" data-edge-key="4" data-edge-id="schema-serve" data-composition-points="590.8,120;700,120" d="M 590.8 120 L 700 120" stroke-width="1.4" marker-end="url(#arrowhead-security)" class="fm-18" />
+  <path data-edge-from="serve" data-edge-to="result" data-edge-label="reported, not run" data-edge-key="5" data-edge-id="serve-result" data-composition-points="778,154;778,231;898,231;898,338" d="M 778 154 L 778 231 L 898 231 L 898 338" stroke-width="1.4" marker-end="url(#arrowhead-dashed)" class="fm-20" />
+  <g id="node-prepare" data-node-id="prepare" data-node-label="prepare" tabindex="0" role="button" aria-label="Focus prepare, one successful attempt, Dependency chain › Executed" aria-pressed="false" data-node-kind="backend" data-node-sublabel="one successful attempt" data-node-tag="SUCCEEDED" data-node-context="Dependency chain › Executed" class="fm-1">
+    <title class="fm-1">prepare · one successful attempt · Dependency chain › Executed · SUCCEEDED</title>
+    <rect x="48" y="86" width="156" height="68" rx="6" class="fm-11" />
+    <rect x="48" y="86" width="156" height="68" rx="6" stroke-width="1.5" class="fm-21" />
+    <g aria-hidden="true" data-semantic-sigil="backend" transform="translate(54 92) scale(0.6875)" class="fm-22">
+      <path d="M6 3 3 8l3 5M10 3l3 5-3 5" class="fm-23" />
+    </g>
+    <text data-node-label="" x="126" y="107" font-size="11" font-weight="600" text-anchor="middle" class="fm-24">prepare</text>
+    <text x="126" y="124" font-size="8" text-anchor="middle" class="fm-25">one successful attempt</text>
+    <text x="126" y="142" font-size="7" text-anchor="middle" class="fm-26">SUCCEEDED</text>
+  </g>
+  <g id="node-migrate" data-node-id="migrate" data-node-label="migrate" tabindex="0" role="button" aria-label="Focus migrate, initial attempt + 2 retries, Dependency chain › Executed" aria-pressed="false" data-node-kind="security" data-node-sublabel="initial attempt + 2 retries" data-node-tag="FAILED" data-node-context="Dependency chain › Executed" class="fm-1">
+    <title class="fm-1">migrate · initial attempt + 2 retries · Dependency chain › Executed · FAILED</title>
+    <rect x="232" y="86" width="156" height="68" rx="6" class="fm-11" />
+    <rect x="232" y="86" width="156" height="68" rx="6" stroke-width="1.5" class="fm-27" />
+    <g aria-hidden="true" data-semantic-sigil="security" transform="translate(238 92) scale(0.6875)" class="fm-28">
+      <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z" class="fm-29" />
+      <path d="m5.8 8 1.5 1.5 3-3" class="fm-29" />
+    </g>
+    <text data-node-label="" x="310" y="107" font-size="11" font-weight="600" text-anchor="middle" class="fm-24">migrate</text>
+    <text x="310" y="124" font-size="8" text-anchor="middle" class="fm-25">initial attempt + 2 retries</text>
+    <text x="310" y="142" font-size="7" text-anchor="middle" class="fm-30">FAILED</text>
+  </g>
+  <g id="node-schema" data-node-id="schema" data-node-label="schema check" tabindex="0" role="button" aria-label="Focus schema check, action never called, Dependency chain › Blocked descendants" aria-pressed="false" data-node-kind="external" data-node-sublabel="action never called" data-node-tag="SKIPPED" data-node-context="Dependency chain › Blocked descendants" class="fm-1">
+    <title class="fm-1">schema check · action never called · Dependency chain › Blocked descendants · SKIPPED</title>
+    <rect x="434.79999999999995" y="86" width="156" height="68" rx="6" class="fm-11" />
+    <rect x="434.79999999999995" y="86" width="156" height="68" rx="6" stroke-width="1.5" class="fm-31" />
+    <g aria-hidden="true" data-semantic-sigil="external" transform="translate(440.79999999999995 92) scale(0.6875)" class="fm-32">
+      <rect x="2.5" y="5" width="8.5" height="8" rx="1.5" class="fm-33" />
+      <path d="M8 2.5h5.5V8M13.5 2.5 7.5 8.5" class="fm-33" />
+    </g>
+    <text data-node-label="" x="512.8" y="107" font-size="11" font-weight="600" text-anchor="middle" class="fm-24">schema check</text>
+    <text x="512.8" y="124" font-size="8" text-anchor="middle" class="fm-25">action never called</text>
+    <text x="512.8" y="142" font-size="7" text-anchor="middle" class="fm-34">SKIPPED</text>
+  </g>
+  <g id="node-serve" data-node-id="serve" data-node-label="serve" tabindex="0" role="button" aria-label="Focus serve, transitively blocked, Dependency chain › Blocked descendants" aria-pressed="false" data-node-kind="external" data-node-sublabel="transitively blocked" data-node-tag="SKIPPED" data-node-context="Dependency chain › Blocked descendants" class="fm-1">
+    <title class="fm-1">serve · transitively blocked · Dependency chain › Blocked descendants · SKIPPED</title>
+    <rect x="700" y="86" width="156" height="68" rx="6" class="fm-11" />
+    <rect x="700" y="86" width="156" height="68" rx="6" stroke-width="1.5" class="fm-31" />
+    <g aria-hidden="true" data-semantic-sigil="external" transform="translate(706 92) scale(0.6875)" class="fm-32">
+      <rect x="2.5" y="5" width="8.5" height="8" rx="1.5" class="fm-33" />
+      <path d="M8 2.5h5.5V8M13.5 2.5 7.5 8.5" class="fm-33" />
+    </g>
+    <text data-node-label="" x="778" y="107" font-size="11" font-weight="600" text-anchor="middle" class="fm-24">serve</text>
+    <text x="778" y="124" font-size="8" text-anchor="middle" class="fm-25">transitively blocked</text>
+    <text x="778" y="142" font-size="7" text-anchor="middle" class="fm-34">SKIPPED</text>
+  </g>
+  <g id="node-audit" data-node-id="audit" data-node-label="audit" tabindex="0" role="button" aria-label="Focus audit, depends only on prepare, Independent branch › Executed" aria-pressed="false" data-node-kind="backend" data-node-sublabel="depends only on prepare" data-node-tag="SUCCEEDED" data-node-context="Independent branch › Executed" class="fm-1">
+    <title class="fm-1">audit · depends only on prepare · Independent branch › Executed · SUCCEEDED</title>
+    <rect x="232" y="212" width="156" height="68" rx="6" class="fm-11" />
+    <rect x="232" y="212" width="156" height="68" rx="6" stroke-width="1.5" class="fm-21" />
+    <g aria-hidden="true" data-semantic-sigil="backend" transform="translate(238 218) scale(0.6875)" class="fm-22">
+      <path d="M6 3 3 8l3 5M10 3l3 5-3 5" class="fm-23" />
+    </g>
+    <text data-node-label="" x="310" y="233" font-size="11" font-weight="600" text-anchor="middle" class="fm-24">audit</text>
+    <text x="310" y="250" font-size="8" text-anchor="middle" class="fm-25">depends only on prepare</text>
+    <text x="310" y="268" font-size="7" text-anchor="middle" class="fm-26">SUCCEEDED</text>
+  </g>
+  <g id="node-result" data-node-id="result" data-node-label="Build result" tabindex="0" role="button" aria-label="Focus Build result, 2 completed · 1 failed · 2 skipped, Reported outcome › Result" aria-pressed="false" data-node-kind="database" data-node-sublabel="2 completed · 1 failed · 2 skipped" data-node-tag="success: false" data-node-context="Reported outcome › Result" class="fm-1">
+    <title class="fm-1">Build result · 2 completed · 1 failed · 2 skipped · Reported outcome › Result · success: false</title>
+    <rect x="806" y="338" width="184" height="68" rx="6" class="fm-11" />
+    <rect x="806" y="338" width="184" height="68" rx="6" stroke-width="1.5" class="fm-35" />
+    <g aria-hidden="true" data-semantic-sigil="database" transform="translate(812 344) scale(0.6875)" class="fm-36">
+      <ellipse cx="8" cy="4" rx="5" ry="2" class="fm-37" />
+      <path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4M3 8c0 1.1 2.2 2 5 2s5-.9 5-2" class="fm-37" />
+    </g>
+    <text data-node-label="" x="898" y="359" font-size="11" font-weight="600" text-anchor="middle" class="fm-24">Build result</text>
+    <text x="898" y="376" font-size="8" text-anchor="middle" class="fm-25">2 completed · 1 failed · 2 skipped</text>
+    <text x="898" y="394" font-size="7" text-anchor="middle" class="fm-38">success: false</text>
+  </g>
+  <g data-edge-from="audit" data-edge-to="result" data-edge-label="completed" data-edge-key="0" data-edge-id="audit-result" class="fm-1">
+    <rect x="531.4" y="359" width="53.199999999999996" height="14" rx="3" class="fm-11" />
+    <text x="558" y="369" font-size="8" text-anchor="middle" class="fm-39">completed</text>
+  </g>
+  <g data-edge-from="migrate" data-edge-to="schema" data-edge-label="blocks" data-edge-key="1" data-edge-id="migrate-schema" class="fm-1">
+    <rect x="392" y="100" width="38.8" height="14" rx="3" class="fm-11" />
+    <text x="411.4" y="110" font-size="8" text-anchor="middle" class="fm-40">blocks</text>
+  </g>
+  <g data-edge-from="prepare" data-edge-to="audit" data-edge-label="independent branch" data-edge-key="2" data-edge-id="prepare-audit" class="fm-1">
+    <rect x="122.80000000000001" y="280" width="96.39999999999999" height="14" rx="3" class="fm-11" />
+    <text x="171" y="290" font-size="8" text-anchor="middle" class="fm-39">independent branch</text>
+  </g>
+  <g data-edge-from="schema" data-edge-to="serve" data-edge-label="blocks transitively" data-edge-key="4" data-edge-id="schema-serve" class="fm-1">
+    <rect x="594.8" y="100" width="101.2" height="14" rx="3" class="fm-11" />
+    <text x="645.4" y="110" font-size="8" text-anchor="middle" class="fm-40">blocks transitively</text>
+  </g>
+  <g data-edge-from="serve" data-edge-to="result" data-edge-label="reported, not run" data-edge-key="5" data-edge-id="serve-result" class="fm-1">
+    <rect x="792.2" y="211" width="91.6" height="14" rx="3" class="fm-11" />
+    <text x="838" y="221" font-size="8" text-anchor="middle" class="fm-41">reported, not run</text>
+  </g>
+  <g data-legend="" class="fm-1">
+    <text x="20" y="434" font-size="12" font-weight="650" class="fm-42">Legend</text>
+    <g data-legend-semantic-kind="backend" data-legend-x="20" data-legend-baseline="454" data-legend-width="91" class="fm-1">
+      <rect x="20" y="446" width="14" height="9" rx="2" stroke-width="1" class="fm-43" />
+      <text x="42" y="454" font-size="7.5" font-weight="500" class="fm-44">Agent logic</text>
+    </g>
+    <g data-legend-semantic-kind="security" data-legend-x="118" data-legend-baseline="454" data-legend-width="70" class="fm-1">
+      <rect x="118" y="446" width="14" height="9" rx="2" stroke-width="1" class="fm-45" />
+      <text x="140" y="454" font-size="7.5" font-weight="500" class="fm-44">Policy</text>
+    </g>
+    <g data-legend-semantic-kind="database" data-legend-x="195" data-legend-baseline="454" data-legend-width="109" class="fm-1">
+      <rect x="195" y="446" width="14" height="9" rx="2" stroke-width="1" class="fm-46" />
+      <text x="217" y="454" font-size="7.5" font-weight="500" class="fm-44">Context / trace</text>
+    </g>
+    <g data-legend-semantic-kind="external" data-legend-x="311" data-legend-baseline="454" data-legend-width="109" class="fm-1">
+      <rect x="311" y="446" width="14" height="9" rx="2" stroke-width="1" class="fm-47" />
+      <text x="333" y="454" font-size="7.5" font-weight="500" class="fm-44">External system</text>
+    </g>
+  </g>
+</svg>
