@@ -193,7 +193,9 @@ async fn status(State(s): State<AppState>) -> Json<StatusResponse> {
         gpu_memory_mb: s.gpu.gpu_memory_mb(),
         total_instructions: s.vm.total_instructions(),
         uptime_secs: s.start_time.elapsed().as_secs(),
-        pipeline_committed: s.pipeline_committed.load(std::sync::atomic::Ordering::Relaxed),
+        pipeline_committed: s
+            .pipeline_committed
+            .load(std::sync::atomic::Ordering::Relaxed),
     })
 }
 
@@ -201,7 +203,9 @@ async fn metrics(State(s): State<AppState>) -> String {
     // Prometheus text format
     let instructions = s.vm.total_instructions();
     let uptime = s.start_time.elapsed().as_secs();
-    let committed = s.pipeline_committed.load(std::sync::atomic::Ordering::Relaxed);
+    let committed = s
+        .pipeline_committed
+        .load(std::sync::atomic::Ordering::Relaxed);
     format!(
         "# HELP flux_thor_instructions_total Total instructions executed\n\
          # TYPE flux_thor_instructions_total counter\n\
