@@ -58,7 +58,9 @@ fn execute_bytecode(bytecode: &[u8]) -> Result<Vec<u8>, String> {
                     return Err("PUSH: insufficient bytes".into());
                 }
                 let val = f64::from_be_bytes(
-                    bytecode[pc + 1..pc + 9].try_into().map_err(|_| "bad float")?,
+                    bytecode[pc + 1..pc + 9]
+                        .try_into()
+                        .map_err(|_| "bad float")?,
                 );
                 stack.push(val);
                 pc += 8;
@@ -67,19 +69,21 @@ fn execute_bytecode(bytecode: &[u8]) -> Result<Vec<u8>, String> {
             0x11 => binop_stack(&mut stack, |a, b| a - b)?,
             0x12 => binop_stack(&mut stack, |a, b| a * b)?,
             0x13 => binop_stack(&mut stack, |a, b| a / b)?,
-            0x45 => break, // HALT
-            0x54 => {
-                // VERIFY — push result
-                let ok = stack.pop().unwrap_or(1.0);
-                stack.push(ok);
-            }
+            0x45 => return finish(&stack), // HALT
             _ => return Err(format!("unknown opcode 0x{op:02X} at pc={pc}")),
         }
         pc += 1;
     }
 
     // Serialize stack as result
-    Ok(serde_json::to_vec(&stack).unwrap_or_default())
+    Err("the program ended without HALT".into())
+}
+
+fn finish(stack: &[f64]) -> Result<Vec<u8>, String> {
+    if !stack.iter().all(|v| v.is_finite()) {
+        return Err("the result is not a finite number".into());
+    }
+    serde_json::to_vec(stack).map_err(|e| e.to_string())
 }
 
 fn binop_stack(stack: &mut Vec<f64>, f: impl Fn(f64, f64) -> f64) -> Result<(), String> {

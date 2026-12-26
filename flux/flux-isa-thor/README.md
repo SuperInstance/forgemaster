@@ -1,6 +1,30 @@
 # flux-isa-thor ⚒️
 
-**Heavyweight FLUX ISA runtime for GPU-class edge** — Jetson Thor / AGX Orin with CUDA, batch CSP solving, fleet coordination.
+**FLUX ISA runtime for edge machines** — bytecode VM, batch CSP solving and sonar physics over HTTP.
+
+## Read this first
+
+- There is no CUDA code. Every batch runs on the CPU, and `gpu_used` is false.
+- `/compile` and `/verify` answer 501: not implemented.
+- The CSP and Thor opcodes are not implemented and stop the program with an error. Only EXTENDED_END works.
+- A program must end with HALT or EXTENDED_END. It may run 100,000 instructions.
+- The fleet, pipeline and PLATO sections describe parts that are unfinished.
+
+## Install
+
+```bash
+cargo install flux-isa-thor
+```
+
+The newest version number: see crates.io.
+
+## Version history
+
+See [CHANGELOG.md](CHANGELOG.md).
+
+## Who can connect
+
+The server listens on 127.0.0.1:8080, this machine only. Another address needs `THOR_TOKEN` of at least 16 characters, sent as `Authorization: Bearer <token>`. The connection is not encrypted. Request bodies are limited to 1 MB and requests to 30 seconds.
 
 ## Architecture
 
@@ -45,8 +69,8 @@
 | 0x80 | PARALLEL_BRANCH | Fan-out to N parallel execution paths |
 | 0x81 | REDUCE | Merge parallel results with reduction op |
 | 0x82 | GPU_COMPILE | Compile current bytecode to CUDA kernel |
-| 0x83 | BATCH_SOLVE | Solve N CSP instances on GPU |
-| 0x84 | SONAR_BATCH | Batch sonar physics on GPU |
+| 0x83 | BATCH_SOLVE | Solve N CSP instances on the CPU |
+| 0x84 | SONAR_BATCH | Batch sonar physics on the CPU |
 | 0x85 | TILE_COMMIT | Commit verified result to PLATO |
 | 0x86 | PATHFIND | Traverse PLATO knowledge graph |
 | 0x87 | EXTENDED_END | End of extended opcode sequence |
@@ -55,14 +79,14 @@
 
 | Method | Path | Description |
 |--------|------|-------------|
-| POST | `/compile` | Compile CSP spec to FLUX bytecodes |
-| POST | `/verify` | Verify a claim (kill-shot endpoint) |
+| POST | `/compile` | Not implemented (501) |
+| POST | `/verify` | Not implemented (501) |
 | POST | `/execute` | Execute FLUX bytecode |
-| POST | `/batch-solve` | Batch CSP solve on GPU |
-| POST | `/batch-sonar` | Batch sonar physics on GPU |
+| POST | `/batch-solve` | Batch CSP solve on the CPU |
+| POST | `/batch-sonar` | Batch sonar physics on the CPU |
 | GET | `/status` | Node status with GPU metrics |
 | GET | `/metrics` | Prometheus metrics |
-| WS | `/stream` | Live execution trace |
+| WS | `/stream` | Echoes text back |
 
 ## Quick Start
 
@@ -78,7 +102,7 @@ cargo build --release
 
 # Environment overrides
 THOR_NODE_ID=thor-1 \
-THOR_LISTEN_ADDR=0.0.0.0:8080 \
+THOR_LISTEN_ADDR=127.0.0.1:8080 \
 THOR_PLATO_URL=http://plato:3000 \
 THOR_GPU_AVAILABLE=true \
 THOR_GPU_MEMORY_MB=262144 \
@@ -89,7 +113,7 @@ THOR_GPU_MEMORY_MB=262144 \
 
 ```toml
 node_id = "thor-1"
-listen_addr = "0.0.0.0:8080"
+listen_addr = "127.0.0.1:8080"
 plato_url = "http://plato:3000"
 gpu_available = true
 gpu_memory_mb = 262144
@@ -105,29 +129,9 @@ cache_max_entries = 100000
 vm_max_stack = 65536
 ```
 
-## CUDA Acceleration
+## Batch solver and sonar
 
-The `GpuDispatcher` automatically routes work to GPU or CPU:
-
-- **Small batches** (<256 items): CPU via Rayon parallelism
-- **Large batches** (≥256 items): GPU via FFI to `libflux_cuda.so`
-
-Production deployment requires:
-1. NVIDIA CUDA toolkit 12.x
-2. `libflux_cuda.so` in `LD_LIBRARY_PATH`
-3. Sufficient GPU memory (256GB+ for Jetson Thor)
-
-### Batch CSP Solver
-
-Solves constraint satisfaction problems using backtracking with arc-consistency:
-- CPU: Rayon parallel across all cores
-- GPU: Batch 1M+ instances in a single kernel launch
-
-### Batch Sonar Physics
-
-Computes sound speed (Mackenzie equation) and absorption (Francois-Garrison):
-- Validated against known oceanographic data
-- Automatic CPU/GPU dispatch
+Both run on the CPU with Rayon. The solver is plain backtracking and gives up after 200,000 tries for one instance, with `error` set. Sound speed uses Mackenzie (1981) and absorption Francois and Garrison (1982); the tests compare absorption with Ainslie and McColm (1998).
 
 ## Fleet Coordination
 
@@ -226,7 +230,7 @@ RUST_LOG=flux_isa_thor=debug cargo test -- --nocapture
 
 ## License
 
-Apache-2.0
+MIT
 
 ## Author
 

@@ -73,7 +73,8 @@ pub async fn find_path(
         if hops > config.max_hops {
             continue;
         }
-        if tile.confidence < config.min_confidence {
+        // A confidence that is not a number never passes.
+        if tile.confidence.is_nan() || tile.confidence < config.min_confidence {
             continue;
         }
 

@@ -50,12 +50,7 @@ pub async fn run(
 /// Compile a CSP JSON spec into FLUX bytecode.
 /// Production: full CSP→FLUX compiler with arc-consistency preprocessing.
 fn compile_csp(csp_json: &[u8]) -> Result<Vec<u8>, String> {
-    // Parse as JSON to validate
     let _: serde_json::Value =
         serde_json::from_slice(csp_json).map_err(|e| format!("invalid JSON: {e}"))?;
-
-    // Minimal bytecode: HALT
-    // Production compiler would emit:
-    //   PUSH vars... CONSTRAIN (per constraint) PROPAGATE SOLVE VERIFY HALT
-    Ok(vec![0x45]) // HALT
+    Err("compiling a CSP spec is not implemented".into())
 }

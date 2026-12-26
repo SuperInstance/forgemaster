@@ -91,10 +91,8 @@ impl BatchSonarPhysics {
 
 /// Mackenzie equation for sound speed in seawater (m/s).
 /// Valid: 0 < T < 30°C, 0 < S < 40 ppt, 0 < D < 8000m
-fn mackenzie_sound_speed(depth: f64, temperature: f64, salinity: f64) -> f64 {
-    1448.96
-        + 4.591 * temperature
-        - 5.304e-2 * temperature.powi(2)
+pub fn mackenzie_sound_speed(depth: f64, temperature: f64, salinity: f64) -> f64 {
+    1448.96 + 4.591 * temperature - 5.304e-2 * temperature.powi(2)
         + 2.374e-4 * temperature.powi(3)
         + 1.340 * (salinity - 35.0)
         + 1.630e-2 * depth
@@ -103,31 +101,39 @@ fn mackenzie_sound_speed(depth: f64, temperature: f64, salinity: f64) -> f64 {
         - 7.139e-13 * temperature * depth.powi(3)
 }
 
-/// Simplified Francois-Garrison absorption (dB/km).
-/// Full model accounts for boric acid, magnesium sulfate, and pure water relaxation.
-fn francois_absorption(
+/// Sound absorption in seawater in dB/km, Francois and Garrison (1982).
+///
+/// Meant for 0.2 to 1000 kHz and salinities of about 30 to 35 PSU.
+pub fn francois_absorption(
     frequency_khz: f64,
-    _depth: f64,
+    depth: f64,
     temperature: f64,
     salinity: f64,
-    _ph: f64,
+    ph: f64,
 ) -> f64 {
-    let f = frequency_khz; // kHz
-    let t = temperature;
-    let s = salinity;
+    let (f, t, s, d) = (frequency_khz, temperature, salinity, depth);
+    let kelvin = t + 273.0;
+    let speed = 1412.0 + 3.21 * t + 1.19 * s + 0.0167 * d;
+    // One salt that takes up sound around its own frequency.
+    let salt = |strength: f64, own: f64| strength * own * f * f / (own * own + f * f);
 
-    // Boric acid contribution
-    let f1 = 0.78 * (s / 35.0).sqrt() * 10.0_f64.powf(t / 26.0);
-    let a1 = 0.106 * (f1 * f * f) / (f1 * f1 + f * f);
+    let boric_acid = salt(
+        8.86 / speed * 10f64.powf(0.78 * ph - 5.0),
+        2.8 * (s / 35.0).sqrt() * 10f64.powf(4.0 - 1245.0 / kelvin),
+    );
+    let magnesium_sulfate = salt(
+        21.44 * s / speed * (1.0 + 0.025 * t) * (1.0 - 1.37e-4 * d + 6.2e-9 * d * d),
+        8.17 * 10f64.powf(8.0 - 1990.0 / kelvin) / (1.0 + 0.0018 * (s - 35.0)),
+    );
+    // The two lines meet at 20 °C. Some copies of the formula have 4.397e-4 for
+    // the first number, and with that they do not.
+    let water = if t <= 20.0 {
+        4.937e-4 - 2.59e-5 * t + 9.11e-7 * t * t - 1.5e-8 * t * t * t
+    } else {
+        3.964e-4 - 1.146e-5 * t + 1.45e-7 * t * t - 6.5e-10 * t * t * t
+    } * (1.0 - 3.83e-5 * d + 4.9e-10 * d * d);
 
-    // MgSO4 contribution
-    let f2 = 42.0 * 10.0_f64.powf(t / 17.0);
-    let a2 = 0.52 * (1.0 + t / 43.0) * (s / 35.0) * (f2 * f * f) / (f2 * f2 + f * f);
-
-    // Pure water
-    let a3 = 0.00049 * f * f;
-
-    a1 + a2 + a3
+    boric_acid + magnesium_sulfate + water * f * f
 }
 
 #[cfg(test)]
@@ -163,6 +169,27 @@ mod tests {
             .collect();
         let results = engine.compute_batch(&params).await;
         assert_eq!(results.len(), 100);
-        assert!(results.iter().all(|r| r.sound_speed > 1400.0 && r.sound_speed < 1600.0));
+        assert!(results
+            .iter()
+            .all(|r| r.sound_speed > 1400.0 && r.sound_speed < 1600.0));
+    }
+}
+
+#[cfg(test)]
+mod formula_tests {
+    use super::*;
+
+    #[test]
+    fn absorption_does_not_jump_at_20_degrees() {
+        let cold = francois_absorption(1000.0, 0.0, 20.0, 35.0, 8.0);
+        let warm = francois_absorption(1000.0, 0.0, 20.000001, 35.0, 8.0);
+        assert!((cold / warm - 1.0).abs() < 1e-3, "{cold} and {warm}");
+    }
+
+    /// Mackenzie's check value: 25 C, 35 PSU, 1000 m.
+    #[test]
+    fn sound_speed_check_value() {
+        let c = mackenzie_sound_speed(1000.0, 25.0, 35.0);
+        assert!((c - 1550.744).abs() < 0.001, "{c}");
     }
 }
