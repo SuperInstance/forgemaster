@@ -12,6 +12,9 @@ pub struct CspSolution {
     pub satisfied: bool,
     pub assignments: Vec<(String, f64)>,
     pub solve_time_ns: u64,
+    /// Set when the instance could not be judged. `satisfied` is then false.
+    #[serde(default)]
+    pub error: Option<String>,
 }
 
 /// Result from a batch sonar computation.
@@ -29,6 +32,7 @@ pub struct SonarResult {
 pub struct GpuDispatcher {
     gpu_available: bool,
     gpu_memory_mb: u32,
+    #[allow(dead_code)]
     max_concurrent_kernels: usize,
     semaphore: Arc<Semaphore>,
 }

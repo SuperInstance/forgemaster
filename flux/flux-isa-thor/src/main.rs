@@ -36,9 +36,26 @@ async fn main() {
                 merged.apply_env(); // env overrides file
                 config = merged;
             }
-            Err(e) => error!("Failed to load config from {config_path}: {e}"),
+            Err(e) => {
+                error!("Failed to load config from {config_path}: {e}");
+                std::process::exit(1);
+            }
         }
     }
+
+    if let Ok(v) = std::env::var("THOR_LISTEN_ADDR") {
+        if v.parse::<std::net::SocketAddr>().is_err() {
+            error!("THOR_LISTEN_ADDR is not an address such as 127.0.0.1:8080");
+            std::process::exit(1);
+        }
+    }
+    let token = match server::check_token(config.listen_addr, std::env::var("THOR_TOKEN").ok()) {
+        Ok(token) => token,
+        Err(e) => {
+            error!("{e}");
+            std::process::exit(1);
+        }
+    };
 
     info!("Node ID: {}", config.node_id);
     info!("Listen: {}", config.listen_addr);
@@ -125,7 +142,7 @@ async fn main() {
         batch_size: config.pipeline_batch_size,
     };
     let pipeline = Arc::new(Pipeline::new(pipeline_config));
-    let (tx_input, rx_input) = tokio::sync::mpsc::channel(1024);
+    let (_tx_input, rx_input) = tokio::sync::mpsc::channel(1024);
     pipeline.run(rx_input).await;
     info!("Pipeline started — 5 stages");
 
@@ -142,7 +159,10 @@ async fn main() {
     };
 
     // ── Start HTTP server ────────────────────────────────────────
-    let app = server::router(state);
+    let mut app = server::router(state);
+    if let Some(token) = &token {
+        app = server::require_token(app, token);
+    }
     let listener = tokio::net::TcpListener::bind(config.listen_addr)
         .await
         .expect("failed to bind");

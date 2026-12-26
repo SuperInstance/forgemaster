@@ -53,61 +53,85 @@ impl BatchCspSolver {
     /// CPU-parallel solve using rayon.
     fn solve_cpu(&self, instances: &[CspInstance]) -> Vec<CspSolution> {
         info!("Solving {} CSP instances on CPU", instances.len());
-        instances
-            .par_iter()
-            .map(|inst| {
-                let start = Instant::now();
-                let solution = backtrack_solve(inst);
-                CspSolution {
-                    instance_id: inst.id,
-                    satisfied: solution.is_some(),
-                    assignments: solution.unwrap_or_default(),
-                    solve_time_ns: start.elapsed().as_nanos() as u64,
-                }
-            })
-            .collect()
+        instances.par_iter().map(solve_one).collect()
     }
 
-    /// GPU batch solve — in production, calls flux_cuda.so via FFI.
+    /// There is no CUDA code yet: large batches run on the CPU too.
     async fn solve_gpu(&self, instances: &[CspInstance]) -> Vec<CspSolution> {
         let sem = self.dispatcher.semaphore();
-        let _permit = sem.acquire().await.unwrap();
-        info!(
-            "Solving {} CSP instances on GPU ({}MB)",
-            instances.len(),
-            self.dispatcher.gpu_memory_mb()
-        );
-
-        // Production: FFI to libflux_cuda.so
-        // For now: CPU fallback with GPU timing simulation
-        let instances_vec = instances.to_vec();
-        tokio::task::spawn_blocking(move || {
-            instances_vec
-                .par_iter()
-                .map(|inst| {
-                    let start = Instant::now();
-                    let solution = backtrack_solve(inst);
-                    CspSolution {
-                        instance_id: inst.id,
-                        satisfied: solution.is_some(),
-                        assignments: solution.unwrap_or_default(),
-                        solve_time_ns: start.elapsed().as_nanos() as u64,
-                    }
-                })
-                .collect()
-        })
-        .await
-        .unwrap_or_default()
+        let _permit = sem.acquire().await.ok();
+        let instances = instances.to_vec();
+        tokio::task::spawn_blocking(move || instances.par_iter().map(solve_one).collect())
+            .await
+            .unwrap_or_default()
     }
 }
 
-/// Simple backtracking solver for demonstration.
-/// Production would use arc-consistency + forward-checking.
+/// Most partial assignments tried for one instance.
+const SEARCH_LIMIT: u64 = 200_000;
+
+fn solve_one(inst: &CspInstance) -> CspSolution {
+    let start = Instant::now();
+    let (assignments, error) = match check_instance(inst) {
+        Err(e) => (None, Some(e.to_string())),
+        Ok(()) => {
+            let mut budget = SEARCH_LIMIT;
+            let found = backtrack_solve_within(inst, &mut budget);
+            let gave_up = found.is_none() && budget == 0;
+            (found, gave_up.then(|| "search limit reached".to_string()))
+        }
+    };
+    CspSolution {
+        instance_id: inst.id,
+        satisfied: assignments.is_some(),
+        assignments: assignments.unwrap_or_default(),
+        solve_time_ns: start.elapsed().as_nanos() as u64,
+        error,
+    }
+}
+
+/// Refuse what cannot be judged.
+fn check_instance(inst: &CspInstance) -> Result<(), &'static str> {
+    let n = inst.variables.len();
+    if n == 0 || inst.domains.len() != n {
+        return Err("each variable needs one domain");
+    }
+    if !inst.domains.iter().flatten().all(|v| v.is_finite()) {
+        return Err("domain values must be finite");
+    }
+    for c in &inst.constraints {
+        if c.var_indices.is_empty() || c.var_indices.iter().any(|&i| i >= n) {
+            return Err("a constraint names no variable, or one that does not exist");
+        }
+        if !c.params.iter().all(|v| v.is_finite()) {
+            return Err("parameters must be finite");
+        }
+        match c.relation {
+            ConstraintRelation::Custom(_) => return Err("custom relations are not implemented"),
+            ConstraintRelation::LessThan | ConstraintRelation::SumEquals if c.params.is_empty() => {
+                return Err("this relation needs a parameter")
+            }
+            _ => {}
+        }
+    }
+    Ok(())
+}
+
+/// Equal up to rounding.
+fn close(a: f64, b: f64) -> bool {
+    (a - b).abs() <= 1e-9 * a.abs().max(b.abs()).max(1.0)
+}
+
+#[cfg(test)]
 fn backtrack_solve(instance: &CspInstance) -> Option<Vec<(String, f64)>> {
+    backtrack_solve_within(instance, &mut { SEARCH_LIMIT })
+}
+
+fn backtrack_solve_within(instance: &CspInstance, budget: &mut u64) -> Option<Vec<(String, f64)>> {
     let n = instance.variables.len();
     let mut assignment = vec![None::<f64>; n];
 
-    if backtrack_recursive(instance, &mut assignment, 0) {
+    if backtrack_recursive(instance, &mut assignment, 0, budget) {
         Some(
             instance
                 .variables
@@ -121,17 +145,26 @@ fn backtrack_solve(instance: &CspInstance) -> Option<Vec<(String, f64)>> {
     }
 }
 
-fn backtrack_recursive(instance: &CspInstance, assignment: &mut [Option<f64>], idx: usize) -> bool {
+fn backtrack_recursive(
+    instance: &CspInstance,
+    assignment: &mut [Option<f64>],
+    idx: usize,
+    budget: &mut u64,
+) -> bool {
     if idx >= instance.variables.len() {
         return check_constraints(instance, assignment);
     }
 
     for &val in &instance.domains[idx] {
+        if *budget == 0 {
+            break;
+        }
+        *budget -= 1;
         assignment[idx] = Some(val);
-        if check_constraints_partial(instance, assignment, idx) {
-            if backtrack_recursive(instance, assignment, idx + 1) {
-                return true;
-            }
+        if check_constraints_partial(instance, assignment, idx)
+            && backtrack_recursive(instance, assignment, idx + 1, budget)
+        {
+            return true;
         }
     }
     assignment[idx] = None;
@@ -174,21 +207,16 @@ fn evaluate_constraint(rel: &ConstraintRelation, params: &[f64], vals: &[f64]) -
         return true;
     }
     match rel {
-        ConstraintRelation::LessThan => vals[0] < params.first().copied().unwrap_or(f64::MAX),
-        ConstraintRelation::Equal => vals.windows(2).all(|w| (w[0] - w[1]).abs() < f64::EPSILON),
-        ConstraintRelation::NotEqual => {
-            vals.windows(2).all(|w| (w[0] - w[1]).abs() >= f64::EPSILON)
-        }
-        ConstraintRelation::SumEquals => {
-            let sum: f64 = vals.iter().sum();
-            let target = params.first().copied().unwrap_or(0.0);
-            (sum - target).abs() < f64::EPSILON * vals.len() as f64
-        }
-        ConstraintRelation::AllDifferent => {
-            let mut seen = std::collections::HashSet::new();
-            vals.iter().all(|v| seen.insert(v.to_bits()))
-        }
-        ConstraintRelation::Custom(_code) => true, // User-defined
+        ConstraintRelation::LessThan => params.first().is_some_and(|&limit| vals[0] < limit),
+        ConstraintRelation::Equal => vals.windows(2).all(|w| close(w[0], w[1])),
+        ConstraintRelation::NotEqual | ConstraintRelation::AllDifferent => vals
+            .iter()
+            .enumerate()
+            .all(|(i, &a)| vals[i + 1..].iter().all(|&b| !close(a, b))),
+        ConstraintRelation::SumEquals => params
+            .first()
+            .is_some_and(|&target| close(vals.iter().sum(), target)),
+        ConstraintRelation::Custom(_) => false,
     }
 }
 

@@ -57,7 +57,7 @@ impl Default for ThorConfig {
                 "thor-{}",
                 hostname::get().unwrap_or_default().to_string_lossy()
             ),
-            listen_addr: "0.0.0.0:8080".parse().unwrap(),
+            listen_addr: "127.0.0.1:8080".parse().unwrap(),
             plato_url: "http://localhost:3000".to_string(),
             gpu_available: false,
             gpu_memory_mb: 0,
